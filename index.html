@@ -1,220 +1,251 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PyForge - پلتفرم توسعه پایتون</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PyForge — پلتفرم مدرن پروژه‌های پایتون</title>
+  <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 
-    <!-- هدر و نوبار بالا -->
+  <div class="wrapper">
+
+    <!-- نوار ناوبری بالا -->
     <header class="navbar">
-        <div class="nav-right">
-            <a href="index.html" class="logo">
-                <span class="logo-icon">Py</span> PyForge
-            </a>
+      <div class="nav-right">
+        <a href="index.html" class="brand-logo">
+          <!-- لوگوی مکعبی سه‌بعدی -->
+          <svg class="logo-cube" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          </svg>
+          PyForge
+        </a>
+        <ul class="menu-links">
+          <li><a href="index.html" class="active">خانه</a></li>
+          <li><a href="#projects">پروژه‌ها</a></li>
+          <li><a href="#docs">مستندات</a></li>
+          <li><a href="#about">درباره ما</a></li>
+          <li><a href="#contact">تماس با ما</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-left">
+        <div class="search-box">
+          <input type="text" placeholder="جستجو در پروژه‌ها...">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
         </div>
-        <nav class="nav-links">
-            <a href="index.html" class="active">خانه</a>
-            <a href="#projects">پروژه‌ها</a>
-            <a href="#">مستندات</a>
-            <a href="#">درباره ما</a>
-            <a href="#">تماس با ما</a>
-        </nav>
-        <div class="nav-left">
-            <div class="search-box">
-                <input type="text" id="searchInput" placeholder="جستجو در پروژه‌ها...">
-                <span class="search-icon">🔍</span>
-            </div>
-            <a href="#projects" class="btn-library">📁 کتابخانه</a>
-        </div>
+        <a href="https://github.com/abolf55" target="_blank" class="btn-github">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+          </svg>
+          گیت‌هاب
+        </a>
+      </div>
     </header>
 
-    <!-- هیرو سکشن -->
+    <!-- سکشن هیرو معرفی پلتفرم -->
     <section class="hero-section">
-        <div class="hero-content">
-            <h1>به <span>PyForge</span> خوش آمدید!</h1>
-            <p>پلتفرم قدرتمند متن‌باز برای توسعه، مدیریت و اشتراک‌گذاری پروژه‌های پایتون.</p>
-            <div class="hero-buttons">
-                <a href="#projects" class="btn-primary">مشاهده پروژه‌ها ‹</a>
-                <a href="#" class="btn-secondary">مطالعه مستندات 📖</a>
-            </div>
+      <div class="hero-text">
+        <h1>به <span>PyForge</span> خوش آمدید!</h1>
+        <p>پلتفرم قدرتمند متن‌باز برای توسعه، مدیریت و اشتراک‌گذاری پروژه‌های پایتون.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn-primary">
+            مشاهده پروژه‌ها
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M15 18l-6-6 6-6"/>
+            </svg>
+          </a>
+          <a href="#docs" class="btn-secondary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+            </svg>
+            مطالعه مستندات
+          </a>
         </div>
-        <div class="hero-image">
-            <!-- قرار دادن تصویر دلخواه شما در ریشه با نام image.webp یا آدرس آن -->
-            <img src="image.webp" alt="PyForge Logo" class="hero-img-file" onerror="this.style.display='none'; document.getElementById('fallback-graphic').style.display='flex';">
-            
-            <div id="fallback-graphic" class="python-3d-graphic" style="display:none;">
-                <div class="cube-badge">&lt;/&gt;</div>
-                <div class="python-logo-symbol">🐍</div>
-                <div class="gear-icon">⚙️</div>
-            </div>
+      </div>
+
+      <!-- المان ۳بعدی لوگوی پایتون و سکوی نوری -->
+      <div class="hero-art-container">
+        <div class="podium-wrap">
+          <div class="floating-code-card">&lt;/&gt;</div>
+          <svg class="floating-gear" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58a.49.49 0 0 0 .12-.61l-1.92-3.32a.488.488 0 0 0-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54a.484.484 0 0 0-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58a.49.49 0 0 0-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/>
+          </svg>
+          <div class="glow-disk"></div>
+          <div class="glow-disk-inner"></div>
+          <!-- آیکون رسمی پایتون با افکت سه‌بعدی نرم -->
+          <svg class="python-badge-3d" viewBox="0 0 128 128">
+            <defs>
+              <linearGradient id="pyBlueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#3ddccb" />
+                <stop offset="100%" stop-color="#008b83" />
+              </linearGradient>
+              <linearGradient id="pyWhiteGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#ffffff" />
+                <stop offset="100%" stop-color="#d4fbf6" />
+              </linearGradient>
+            </defs>
+            <path fill="url(#pyBlueGrad)" d="M63.5 6.6c-27.4 0-25.7 11.9-25.7 11.9l.03 12.3h26.2v3.7H27.5S11.6 32.7 11.6 60.1s13.9 26.5 13.9 26.5h8.3v-11.7s-.4-13.9 13.7-13.9h26.4s13.3.2 13.3-13.1V19.7S88.9 6.6 63.5 6.6zm-14.5 7.4a4.1 4.1 0 1 1 0 8.2 4.1 4.1 0 0 1 0-8.2z"/>
+            <path fill="url(#pyWhiteGrad)" d="M64.5 121.4c27.4 0 25.7-11.9 25.7-11.9l-.03-12.3H64v-3.7h36.5s15.9 1.8 15.9-25.6-13.9-26.5-13.9-26.5h-8.3v11.7s.4 13.9-13.7 13.9H54.1s-13.3-.2-13.3 13.1v28.2s-1.7 13.1 23.7 13.1zm14.5-7.4a4.1 4.1 0 1 1 0-8.2 4.1 4.1 0 0 1 0 8.2z"/>
+          </svg>
         </div>
+      </div>
     </section>
 
-    <!-- بخش آخرین پروژه‌ها -->
-    <section class="projects-section" id="projects">
-        <div class="section-header">
-            <h2>مخزن جامع پروژه‌ها</h2>
-            <p>برترین پروژه‌های جامعه PyForge را کاوش و دانلود کنید.</p>
+    <!-- تیتر پروژه‌ها -->
+    <div class="section-header" id="projects">
+      <div class="title-with-lines">
+        <span class="title-line"></span>
+        <h2>آخرین پروژه‌ها</h2>
+        <span class="title-line reverse"></span>
+      </div>
+      <p>برترین پروژه‌های جامعه PyForge را کاوش کنید.</p>
+    </div>
+
+    <!-- گرید کارت‌های چهارگانه مشابه تصویر -->
+    <main class="cards-grid">
+
+      <!-- کارت ۱: PyCLI Pro -->
+      <a href="projects/easy-cmd.html" class="ui-card">
+        <div>
+          <div class="card-icon icon-teal-dark">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="4 17 10 11 4 5"></polyline>
+              <line x1="12" y1="19" x2="20" y2="19"></line>
+            </svg>
+          </div>
+          <h3>PyCLI Pro</h3>
+          <p>یک رابط خط فرمان قدرتمند و ساده برای مدیریت پروژه‌های پایتون.</p>
         </div>
-
-        <div class="projects-grid" id="projectsGrid">
-            <!-- پروژه ۱: Easy CMD -->
-            <div class="project-card" data-title="easy cmd خط فرمان">
-                <div class="card-icon">&gt;_</div>
-                <h3>Easy CMD</h3>
-                <p>محیط خط فرمان ساده و کاربردی برای اجرای دستورات پایتون و سیستم.</p>
-                <div class="card-footer">
-                    <span class="rating">⭐ 4.8</span>
-                    <span class="downloads">📥 12.5k</span>
-                    <a href="#" class="tag">دانلود</a>
-                </div>
-            </div>
-
-            <!-- پروژه ۲: Download From YouTube -->
-            <div class="project-card" data-title="download from youtube دانلود از یوتیوب">
-                <div class="card-icon">📥</div>
-                <h3>Download From YouTube</h3>
-                <p>ابزار گرافیکی سریع برای دانلود ویدیوها و لیست‌های پخش یوتیوب.</p>
-                <div class="card-footer">
-                    <span class="rating">⭐ 4.9</span>
-                    <span class="downloads">📥 24.1k</span>
-                    <a href="download from youtube.rar" class="tag">دانلود</a>
-                </div>
-            </div>
-
-            <!-- پروژه ۳: PyVault 2 -->
-            <div class="project-card" data-title="pyvault 2 پای‌ولت ۲ مدیریت رمز عبور">
-                <div class="card-icon">🔐</div>
-                <h3>PyVault 2</h3>
-                <p>نسخه پیشرفته گاوصندوق دیجیتال و مدیریت امن اطلاعات و کلمات عبور.</p>
-                <div class="card-footer">
-                    <span class="rating">⭐ 4.9</span>
-                    <span class="downloads">📥 15.2k</span>
-                    <a href="#" class="tag">دانلود</a>
-                </div>
-            </div>
-
-            <!-- پروژه ۴: Database Reader -->
-            <div class="project-card" data-title="database reader خواننده پایگاه داده">
-                <div class="card-icon">📊</div>
-                <h3>Database Reader</h3>
-                <p>ابزار سبک برای اتصال، مشاهده و کوئری‌زدن سریع به پایگاه‌های داده مختلف.</p>
-                <div class="card-footer">
-                    <span class="rating">⭐ 4.7</span>
-                    <span class="downloads">📥 8.3k</span>
-                    <a href="#" class="tag">دانلود</a>
-                </div>
-            </div>
-
-            <!-- پروژه ۵: Supermarket App -->
-            <div class="project-card" data-title="supermarket app سوپرمارکت فروشگاهی">
-                <div class="card-icon">🛒</div>
-                <h3>Supermarket App</h3>
-                <p>سیستم کامل مدیریت فروشگاه، انبارداری و فاکتور فروش.</p>
-                <div class="card-footer">
-                    <span class="rating">⭐ 4.6</span>
-                    <span class="downloads">📥 9.8k</span>
-                    <a href="#" class="tag">دانلود</a>
-                </div>
-            </div>
-
-            <!-- پروژه ۶: RGB Color Picker -->
-            <div class="project-card" data-title="rgb color picker انتخابگر رنگ">
-                <div class="card-icon">🎨</div>
-                <h3>انتخابگر رنگ RGB</h3>
-                <p>ابزار کاربردی طراحان برای استخراج و تبدیل کدهای رنگی تصویر و صفحه.</p>
-                <div class="card-footer">
-                    <span class="rating">⭐ 4.8</span>
-                    <span class="downloads">📥 11.0k</span>
-                    <a href="rgb-color-picker.html" class="tag">مشاهده</a>
-                </div>
-            </div>
-
-            <!-- پروژه ۷: PyVault (نسخه اول) -->
-            <div class="project-card" data-title="pyvault پای‌ولت رمز عبور">
-                <div class="card-icon">🔒</div>
-                <h3>PyVault</h3>
-                <p>مدیریت امن رمزهای عبور با رمزنگاری پیشرفته داده‌ها.</p>
-                <div class="card-footer">
-                    <span class="rating">⭐ 4.7</span>
-                    <span class="downloads">📥 7.5k</span>
-                    <a href="#" class="tag">دانلود</a>
-                </div>
-            </div>
-
-            <!-- پروژه ۸: User Auth Framework -->
-            <div class="project-card" data-title="user auth framework احراز هویت کاربران">
-                <div class="card-icon">👤</div>
-                <h3>User Auth Framework</h3>
-                <p>چارچوب استاندارد احراز هویت، ثبت‌نام و مدیریت سطح دسترسی کاربران.</p>
-                <div class="card-footer">
-                    <span class="rating">⭐ 4.9</span>
-                    <span class="downloads">📥 14.3k</span>
-                    <a href="#" class="tag">دانلود</a>
-                </div>
-            </div>
-
-            <!-- پروژه ۹: Geometric Patterns -->
-            <div class="project-card" data-title="رسم الگوهای هندسی و گل گرافیک">
-                <div class="card-icon">🌸</div>
-                <h3>رسم الگوهای هندسی و گل</h3>
-                <p>برنامه گرافیکی پایتون برای ترسیم طرح‌های اسلیمی و هندسی شگفت‌انگیز.</p>
-                <div class="card-footer">
-                    <span class="rating">⭐ 4.8</span>
-                    <span class="downloads">📥 10.2k</span>
-                    <a href="#" class="tag">دانلود</a>
-                </div>
-            </div>
-
-            <!-- پروژه ۱۰: Python Calculator -->
-            <div class="project-card" data-title="ماشین حساب پایتون calculator">
-                <div class="card-icon">🔢</div>
-                <h3>ماشین حساب پایتون</h3>
-                <p>ماشین حساب مهندسی و ساده با رابط کاربری گرافیکی مدرن.</p>
-                <div class="card-footer">
-                    <span class="rating">⭐ 4.7</span>
-                    <span class="downloads">📥 18.6k</span>
-                    <a href="#" class="tag">دانلود</a>
-                </div>
-            </div>
+        <div class="card-meta">
+          <div class="meta-stats">
+            <span class="stat-item">
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              4.8
+            </span>
+            <span class="stat-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              12.5k
+            </span>
+          </div>
+          <span class="card-tag">ابزار</span>
         </div>
-    </section>
+      </a>
 
-    <!-- بنر پایینی CTA -->
-    <section class="cta-banner">
-        <div class="cta-content">
-            <div class="cta-icon">🚀</div>
-            <div class="cta-text">
-                <h3>با PyForge، فراتر از کدنویسی بروید!</h3>
-                <p>ابزارهای حرفه‌ای برای توسعه سریع‌تر و هوشمندانه‌تر</p>
-            </div>
+      <!-- کارت ۲: PyAnalytics -->
+      <a href="projects/database-viewer.html" class="ui-card">
+        <div>
+          <div class="card-icon icon-cyan-glow">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="20" x2="18" y2="10"></line>
+              <line x1="12" y1="20" x2="12" y2="4"></line>
+              <line x1="6" y1="20" x2="6" y2="14"></line>
+            </svg>
+          </div>
+          <h3>PyAnalytics</h3>
+          <p>ابزاری برای تحلیل و مصورسازی داده‌ها با پایتون.</p>
         </div>
-        <a href="#projects" class="btn-cta">همین حال شروع کنید ›</a>
-    </section>
+        <div class="card-meta">
+          <div class="meta-stats">
+            <span class="stat-item">
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              4.7
+            </span>
+            <span class="stat-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              8.3k
+            </span>
+          </div>
+          <span class="card-tag">تحلیل داده</span>
+        </div>
+      </a>
 
-    <!-- اسکریپت جستجوی زنده -->
-    <script>
-        const searchInput = document.getElementById('searchInput');
-        const projectCards = document.querySelectorAll('.project-card');
+      <!-- کارت ۳: PyForge-UI -->
+      <a href="projects/supermarket.html" class="ui-card">
+        <div>
+          <div class="card-icon icon-cube-glass">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+              <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+              <line x1="12" y1="22.08" x2="12" y2="12"></line>
+            </svg>
+          </div>
+          <h3>PyForge-UI</h3>
+          <p>قالب رابط کاربری مدرن برای برنامه‌های پایتون.</p>
+        </div>
+        <div class="card-meta">
+          <div class="meta-stats">
+            <span class="stat-item">
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              4.9
+            </span>
+            <span class="stat-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              15.2k
+            </span>
+          </div>
+          <span class="card-tag">رابط کاربری</span>
+        </div>
+      </a>
 
-        searchInput.addEventListener('input', function(e) {
-            const term = e.target.value.toLowerCase().trim();
-            projectCards.forEach(card => {
-                const keywords = card.getAttribute('data-title').toLowerCase();
-                const titleText = card.querySelector('h3').textContent.toLowerCase();
-                const descText = card.querySelector('p').textContent.toLowerCase();
-                
-                if (keywords.includes(term) || titleText.includes(term) || descText.includes(term)) {
-                    card.style.display = 'block';
-                } else {
-                    card.style.display = 'none';
-                }
-            });
-        });
-    </script>
+      <!-- کارت ۴: PyCloud -->
+      <a href="projects/pyvault-2.html" class="ui-card">
+        <div>
+          <div class="card-icon icon-cloud-glow">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+              <polyline points="12 12 12 8"></polyline>
+              <polyline points="9 11 12 8 15 11"></polyline>
+            </svg>
+          </div>
+          <h3>PyCloud</h3>
+          <p>راهکاری برای استقرار و مدیریت برنامه‌ها در فضای ابری.</p>
+        </div>
+        <div class="card-meta">
+          <div class="meta-stats">
+            <span class="stat-item">
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              4.6
+            </span>
+            <span class="stat-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              9.1k
+            </span>
+          </div>
+          <span class="card-tag">ابر</span>
+        </div>
+      </a>
+
+    </main>
+
+    <!-- بنر پایینی نئونی سرتاسری -->
+    <div class="bottom-banner">
+      <div class="banner-content">
+        <!-- آیکون راکت -->
+        <svg class="banner-rocket-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/>
+          <path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/>
+          <path d="M9 12H4s.55-3.03 2-4.5c1.62-1.63 5-2 5-2"/>
+          <path d="M12 9v5s3.03-.55 4.5-2c1.63-1.62 2-5 2-5"/>
+        </svg>
+        <div class="banner-text">
+          <h4>با PyForge، فراتر از کدنویسی بروید!</h4>
+          <p>ابزارهای حرفه‌ای برای توسعه سریع‌تر و هوشمندانه‌تر.</p>
+        </div>
+      </div>
+      <a href="#projects" class="btn-banner">
+        همین حالا شروع کنید
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M15 18l-6-6 6-6"/>
+        </svg>
+      </a>
+    </div>
+
+  </div>
+
 </body>
 </html>
