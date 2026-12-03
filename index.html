@@ -1,294 +1,126 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PyForge — اکوسیستم پروژه‌های مدرن پایتون</title>
-  <link rel="stylesheet" href="style.css?v=3">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PyForge - پلتفرم توسعه پایتون</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- فونت وزیرمتن برای زیبایی متن‌های فارسی -->
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
 
-  <div class="container">
-    
-    <!-- هدر شیشه‌ای -->
-    <header>
-      <a href="index.html" class="logo">Py<span>Forge</span> ⚡</a>
-      <ul class="nav-links">
-        <li><a href="index.html">خانه و پروژه‌ها</a></li>
-        <li><a href="https://github.com/abolf55" target="_blank">مخزن گیت‌هاب</a></li>
-      </ul>
+    <!-- هدر و نوبار بالا -->
+    <header class="navbar">
+        <div class="nav-right">
+            <a href="#" class="logo">
+                <span class="logo-icon">立方</span> PyForge
+            </a>
+        </div>
+        <nav class="nav-links">
+            <a href="#" class="active">خانه</a>
+            <a href="#">پروژه‌ها</a>
+            <a href="#">مستندات</a>
+            <a href="#">درباره ما</a>
+            <a href="#">تماس با ما</a>
+        </nav>
+        <div class="nav-left">
+            <div class="search-box">
+                <input type="text" placeholder="جستجو در پروژه‌ها...">
+                <span class="search-icon">🔍</span>
+            </div>
+            <a href="#" class="btn-library">📁 کتابخانه</a>
+        </div>
     </header>
 
-    <!-- هیرو سکشن -->
-    <section class="hero">
-      <div class="hero-badge">⚡ توسعه نرم‌افزار و ابزارهای بهینه‌شده</div>
-      <h1>معماری کدهای مدرن در <span>PyForge</span></h1>
-      <p>مجموعه‌ای جامع و سازمان‌یافته از ابزارهای دسکتاپ گرافیکی، اسکریپت‌های سیستمی و پروژه‌های کاربردی پایتون با بالاترین ضریب پایداری.</p>
+    <!-- هیرو سکشن (بخش معرفی اصلی) -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1>به <span>PyForge</span> خوش آمدید!</h1>
+            <p>پلتفرم قدرتمند متن‌باز برای توسعه، مدیریت و اشتراک‌گذاری پروژه‌های پایتون.</p>
+            <div class="hero-buttons">
+                <a href="#" class="btn-primary">مشاهده پروژه‌ها ‹</a>
+                <a href="#" class="btn-secondary">مطالعه مستندات 📖</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="python-3d-graphic">
+                <div class="cube-badge">&lt;/&gt;</div>
+                <div class="python-logo-symbol">🐍</div>
+                <div class="gear-icon">⚙️</div>
+            </div>
+        </div>
     </section>
 
-    <!-- شبکه کادرهای جادار پروژه‌ها -->
-    <main class="projects-grid">
+    <!-- بخش آخرین پروژه‌ها -->
+    <section class="projects-section">
+        <div class="section-header">
+            <h2>آخرین پروژه‌ها</h2>
+            <p>برترین پروژه‌های جامعه PyForge را کاوش کنید.</p>
+        </div>
 
-      <!-- ۱. PyVault 2 -->
-      <article class="project-card">
-        <div>
-          <div class="card-top">
-            <h3>PyVault 2 — مدیریت پسورد</h3>
-            <span class="category-tag">امنیت داده</span>
-          </div>
-          <p class="desc">
-            سامانه حرفه‌ای و ایزوله برای نگهداری امن کلیدها و رمزهای عبور بدون اتصال به هیچ سرور خارجی. پایگاه داده کاملاً لوکال و رمزنگاری‌شده بوده و امکان دسته‌بندی حساب‌ها و جستجوی آنی را به همراه تولید خودکار رمزهای پیچیده مهیا می‌سازد.
-          </p>
-          <ul class="feature-bullets">
-            <li>ذخیره‌سازی رمزنگاری‌شده بر بستر پایگاه داده محلی SQLite</li>
-            <li>عدم نیاز به اینترنت و حفظ ۱۰۰ درصدی حریم خصوصی کاربر</li>
-            <li>رابط کاربری مدرن با دسترسی سریع به کپی پسوردها</li>
-          </ul>
-        </div>
-        <div class="card-footer">
-          <div class="tech-badges">
-            <span class="badge">Tkinter</span>
-            <span class="badge">SQLite</span>
-            <span class="badge">Crypto</span>
-          </div>
-          <a href="projects/pyvault-2.html" class="btn-download">مشاهده و دانلود</a>
-        </div>
-      </article>
+        <div class="projects-grid">
+            <!-- کارت ۱ -->
+            <div class="project-card">
+                <div class="card-icon cli-icon">&gt;_</div>
+                <h3>PyCLI Pro</h3>
+                <p>پک رابط خط فرمان قدرتمند و ساده برای مدیریت پروژه‌های پایتون.</p>
+                <div class="card-footer">
+                    <span class="rating">⭐ 4.8</span>
+                    <span class="downloads">📥 12.5k</span>
+                    <span class="tag">ابزار</span>
+                </div>
+            </div>
 
-      <!-- ۲. Download From YouTube -->
-      <article class="project-card">
-        <div>
-          <div class="card-top">
-            <h3>Download From YouTube</h3>
-            <span class="category-tag">چندرسانه‌ای</span>
-          </div>
-          <p class="desc">
-            ابزار هوشمند دانلود مستقیم ویدیو و فایل‌های صوتی از یوتیوب با معماری بهینه‌شده پایتون. این نرم‌افزار ضمن فراهم ساختن امکان انتخاب رزولوشن دلخواه (از 360p تا 4K)، قابلیت استخراج مستقیم فایل‌های صوتی MP3 با کیفیت ۳۲۰ را داراست.
-          </p>
-          <ul class="feature-bullets">
-            <li>یکپارچه‌سازی شده با موتور قدرتمند yt-dlp برای پایداری بالا</li>
-            <li>استخراج مستقیم صدای ویدیوها بدون نیاز به ابزار جانبی</li>
-            <li>نمایش درصد پیشرفت دانلود و سرعت تبادل داده به‌صورت زنده</li>
-          </ul>
-        </div>
-        <div class="card-footer">
-          <div class="tech-badges">
-            <span class="badge">yt-dlp</span>
-            <span class="badge">Tkinter</span>
-            <span class="badge">FFmpeg</span>
-          </div>
-          <a href="projects/youtube-downloader.html" class="btn-download">مشاهده و دانلود</a>
-        </div>
-      </article>
+            <!-- کارت ۲ -->
+            <div class="project-card">
+                <div class="card-icon analytics-icon">📊</div>
+                <h3>PyAnalytics</h3>
+                <p>ابزاری برای تحلیل و مصورسازی داده‌ها با پایتون.</p>
+                <div class="card-footer">
+                    <span class="rating">⭐ 4.7</span>
+                    <span class="downloads">📥 8.3k</span>
+                    <span class="tag data-tag">تحلیل داده</span>
+                </div>
+            </div>
 
-      <!-- ۳. Supermarket App -->
-      <article class="project-card">
-        <div>
-          <div class="card-top">
-            <h3>Supermarket App</h3>
-            <span class="category-tag">مدیریت و انبار</span>
-          </div>
-          <p class="desc">
-            نرم‌افزار جامع مدیریت حسابداری، فروش و کنترل موجودی انبار برای فروشگاه‌ها و سوپرمارکت‌ها. امکان ثبت کالاها با بارکد، محاسبه آنی مالیات و تخفیف‌ها، صدور فاکتور رسمی و ثبت سوابق خرید و فروش در این برنامه پیاده‌سازی شده است.
-          </p>
-          <ul class="feature-bullets">
-            <li>مدیریت کالاها، گروه‌بندی دسته‌ها و هشدار اتمام موجودی</li>
-            <li>صدور صورت‌حساب لحظه‌ای با رابط فروش بسیار روان</li>
-            <li>ثبت تاریخچه تراکنش‌ها در بانک داده لوکال و بدون قطعی</li>
-          </ul>
-        </div>
-        <div class="card-footer">
-          <div class="tech-badges">
-            <span class="badge">CustomTkinter</span>
-            <span class="badge">SQLite</span>
-          </div>
-          <a href="projects/supermarket.html" class="btn-download">مشاهده و دانلود</a>
-        </div>
-      </article>
+            <!-- کارت ۳ -->
+            <div class="project-card">
+                <div class="card-icon ui-icon">📦</div>
+                <h3>PyForge-UI</h3>
+                <p>قالب رابط کاربری مدرن برای برنامه‌های پایتون.</p>
+                <div class="card-footer">
+                    <span class="rating">⭐ 4.9</span>
+                    <span class="downloads">📥 15.2k</span>
+                    <span class="tag ui-tag">رابط کاربری</span>
+                </div>
+            </div>
 
-      <!-- ۴. Easy CMD -->
-      <article class="project-card">
-        <div>
-          <div class="card-top">
-            <h3>Easy CMD</h3>
-            <span class="category-tag">ابزار CLI</span>
-          </div>
-          <p class="desc">
-            جعبه‌ابزار خط فرمان چندمنظوره برای جایگزینی دستورات پیچیده سیستمی با میانبرهای ساده و سریع. این ابزار به متخصصان اجازه می‌دهد تست‌های پینگ، اطلاعات سخت‌افزاری، بررسی پورت‌های باز و مانیتورینگ پردازش‌ها را تنها با یک دستور اجرا نمایند.
-          </p>
-          <ul class="feature-bullets">
-            <li>اتوماسیون سریع تنظیمات شبکه و پاک‌سازی حافظه کش ویندوز</li>
-            <li>منوی تعاملی و کاربرپسند متنی بدون نیاز به حفظ دستورات</li>
-            <li>سرعت اجرای فوق‌العاده با کمترین استفاده از رم و پردازنده</li>
-          </ul>
+            <!-- کارت ۴ -->
+            <div class="project-card">
+                <div class="card-icon cloud-icon">☁️</div>
+                <h3>PyCloud</h3>
+                <p>راهکاری برای اشتراک‌گذار و مدیریت برنامه‌ها در فضای ابری.</p>
+                <div class="card-footer">
+                    <span class="rating">⭐ 4.6</span>
+                    <span class="downloads">📥 9.1k</span>
+                    <span class="tag cloud-tag">ابر</span>
+                </div>
+            </div>
         </div>
-        <div class="card-footer">
-          <div class="tech-badges">
-            <span class="badge">Python Core</span>
-            <span class="badge">OS / Sys</span>
-          </div>
-          <a href="projects/easy-cmd.html" class="btn-download">مشاهده و دانلود</a>
-        </div>
-      </article>
+    </section>
 
-      <!-- ۵. Database Reader -->
-      <article class="project-card">
-        <div>
-          <div class="card-top">
-            <h3>Database Reader</h3>
-            <span class="category-tag">تحلیل دیتابیس</span>
-          </div>
-          <p class="desc">
-            نرم‌افزار فوق‌العاده سبک برای مرور، بررسی و تحلیل جداول فایل‌های دیتابیس SQLite بدون نیاز به نصب نرم‌افزارهای سنگین. امکان جستجوی پیشرفته بر اساس ستون‌ها، فیلتر داده‌ها و نمایش ساختاریافته فیلدها در قالب یک جدول مرتب فراهم شده است.
-          </p>
-          <ul class="feature-bullets">
-            <li>لود آنی دیتابیس‌ها و استخراج فهرست تمامی جداول به همراه اسکیما</li>
-            <li>قابلیت اجرای کوئری‌های دلخواه SQL و مشاهده مستقیم خروجی</li>
-            <li>محیط گرافیکی ساده و بدون پیچیدگی‌های ابزارهای سروری</li>
-          </ul>
+    <!-- بنر پایینی (CTA) -->
+    <section class="cta-banner">
+        <div class="cta-content">
+            <div class="cta-icon">🚀</div>
+            <div class="cta-text">
+                <h3>با PyForge، فراتر از کدنویسی بروید!</h3>
+                <p>ابزارهای حرفه‌ای برای توسعه سریع‌تر و هوشمندانه‌تر</p>
+            </div>
         </div>
-        <div class="card-footer">
-          <div class="tech-badges">
-            <span class="badge">SQLite3</span>
-            <span class="badge">GUI Viewer</span>
-          </div>
-          <a href="projects/database-viewer.html" class="btn-download">مشاهده و دانلود</a>
-        </div>
-      </article>
-
-      <!-- ۶. User Auth Framework -->
-      <article class="project-card">
-        <div>
-          <div class="card-top">
-            <h3>User Auth Framework</h3>
-            <span class="category-tag">احراز هویت</span>
-          </div>
-          <p class="desc">
-            یک فریم‌ورک ماژولار و آماده جهت افزودن بخش عضویت، ورود، تغییر پسورد و اعتبارسنجی سطح دسترسی به برنامه‌های دسکتاپ پایتون. الگوریتم‌های هش کردن رمزها و پیشگیری از ورودی‌های نامعتبر از پیش در این کدها پیاده‌سازی و تست شده‌اند.
-          </p>
-          <ul class="feature-bullets">
-            <li>رمزنگاری و هش امن پسوردها بر پایه توابع استاندارد هشداری</li>
-            <li>مدیریت سشن‌های فعال و فرم‌های ثبت‌نام و لاگین واکنش‌گرا</li>
-            <li>سورس مرتب با قابلیت یکپارچه‌سازی سریع در هر پروژه جدید</li>
-          </ul>
-        </div>
-        <div class="card-footer">
-          <div class="tech-badges">
-            <span class="badge">Hashlib</span>
-            <span class="badge">Auth System</span>
-          </div>
-          <a href="projects/user-auth.html" class="btn-download">مشاهده و دانلود</a>
-        </div>
-      </article>
-
-      <!-- ۷. انتخابگر رنگ RGB -->
-      <article class="project-card">
-        <div>
-          <div class="card-top">
-            <h3>انتخابگر رنگ RGB</h3>
-            <span class="category-tag">ابزار وب</span>
-          </div>
-          <p class="desc">
-            ابزار تحت وب سریع، مدرن و مینیمال برای انتخاب دقیق رنگ‌ها و تبدیل آنی کدهای هگزادسیمال (HEX) به مقادیر RGB. این برنامه به طراحان و توسعه‌دهندگان فرانت‌اند این امکان را می‌دهد که با یک کلیک کد رنگ دلخواه را در کلیپ‌بورد کپی نمایند.
-          </p>
-          <ul class="feature-bullets">
-            <li>پیش‌نمایش بلادرنگ رنگ انتخاب‌شده با اسلایدرهای روان</li>
-            <li>کپی یک‌کلیکی کدهای HEX و RGB برای صرفه‌جویی در زمان</li>
-            <li>کاملاً ایزوله، سبک و بدون وابستگی به کتابخانه‌های سنگین</li>
-          </ul>
-        </div>
-        <div class="card-footer">
-          <div class="tech-badges">
-            <span class="badge">HTML5</span>
-            <span class="badge">Vanilla JS</span>
-          </div>
-          <a href="projects/rgb-color-picker.html" class="btn-download">مشاهده و دانلود</a>
-        </div>
-      </article>
-
-      <!-- ۸. PyVault Classic -->
-      <article class="project-card">
-        <div>
-          <div class="card-top">
-            <h3>PyVault Classic</h3>
-            <span class="category-tag">امنیت</span>
-          </div>
-          <p class="desc">
-            اولین نسل از نرم‌افزار گاوصندوق رمز عبور که با تمرکز بر سادگی محض و پایداری کدهای پایه ساخته شد. این نسخه با رابط استاندارد CustomTkinter تجربه‌ای بدون باگ، سریع و در دسترس برای کاربرانی که به امکانات حداقلی نیاز دارند مهیا می‌کند.
-          </p>
-          <ul class="feature-bullets">
-            <li>رابط کاربردی ساده و تمرکز بر دسترسی سریع به اطلاعات</li>
-            <li>ذخیره اطلاعات در فایل دیتابیس مستقل محلی</li>
-            <li>حجم کم فایل خروجی نصبی و اجرای سبک</li>
-          </ul>
-        </div>
-        <div class="card-footer">
-          <div class="tech-badges">
-            <span class="badge">CustomTkinter</span>
-            <span class="badge">SQLite</span>
-          </div>
-          <a href="projects/pyvault.html" class="btn-download">مشاهده و دانلود</a>
-        </div>
-      </article>
-
-      <!-- ۹. رسم الگوهای هندسی و گل -->
-      <article class="project-card">
-        <div>
-          <div class="card-top">
-            <h3>رسم الگوهای هندسی و گل</h3>
-            <span class="category-tag">الگوریتم گرافیکی</span>
-          </div>
-          <p class="desc">
-            مجموعه‌ای از الگوریتم‌های محاسباتی و فرمول‌های مثلثاتی برای تولید اشکال هندسی، گل‌های متقارن و طرح‌های ریاضیاتی فراکتالی به کمک موتور گرافیکی Turtle در پایتون که جنبه آموزشی و مدل‌سازی تصویری بالایی دارد.
-          </p>
-          <ul class="feature-bullets">
-            <li>رسم گام‌به‌گام و متحرک منحنی‌های پیچیده ریاضی با ماژول Turtle</li>
-            <li>تنظیم رنگ‌بندی‌های پویا و گرادیان در حین اجرای کد</li>
-            <li>کدهای خوانا و آموزشی مناسب یادگیری ساختارهای حلقه‌ای و هندسه</li>
-          </ul>
-        </div>
-        <div class="card-footer">
-          <div class="tech-badges">
-            <span class="badge">Turtle Engine</span>
-            <span class="badge">Math Geometry</span>
-          </div>
-          <a href="projects/turtle-art.html" class="btn-download">مشاهده و دانلود</a>
-        </div>
-      </article>
-
-      <!-- ۱۰. ماشین حساب پایتون -->
-      <article class="project-card">
-        <div>
-          <div class="card-top">
-            <h3>ماشین حساب پایتون</h3>
-            <span class="category-tag">محاسباتی</span>
-          </div>
-          <p class="desc">
-            ماشین حساب روان دسکتاپ برای انجام سریع محاسبات ریاضی استاندارد، اعشاری و توابع پایه با چیدمان کلیدهای منظم و بدون تاخیر. برنامه از مکانیزم جلوگیری از تقسیم بر صفر و مدیریت خطاهای ورودی نامعتبر به خوبی پشتیبانی می‌کند.
-          </p>
-          <ul class="feature-bullets">
-            <li>پشتیبانی از چهار عمل اصلی به همراه درصدهای مالی و توان</li>
-            <li>پاسخ‌دهی سریع کلیدهای کیبورد برای تایپ مستقیم اعداد</li>
-            <li>رابط کاربری تمیز و بدون شلوغی‌های غیرضروری</li>
-          </ul>
-        </div>
-        <div class="card-footer">
-          <div class="tech-badges">
-            <span class="badge">Tkinter</span>
-            <span class="badge">Math Engine</span>
-          </div>
-          <a href="projects/calculator.html" class="btn-download">مشاهده و دانلود</a>
-        </div>
-      </article>
-
-    </main>
-
-    <!-- فوتر شیشه‌ای -->
-    <footer>
-      <p>© 2026 PyForge — تمامی حقوق برای مخزن پروژه‌های پایتون محفوظ است.</p>
-    </footer>
-
-  </div>
+        <a href="#" class="btn-cta">همین حال شروع کنید ›</a>
+    </section>
 
 </body>
 </html>
