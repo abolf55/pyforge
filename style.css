@@ -1,22 +1,19 @@
 @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap');
 
 :root {
-  /* پالت رنگی خفن غیردارک: یخی، ایندیگو و آبی رویال (بدون قرمز) */
-  --bg-gradient: linear-gradient(135deg, #eef2ff 0%, #e0e7ff 45%, #dbeafe 100%);
-  --card-bg: rgba(255, 255, 255, 0.75);
-  --card-border: rgba(255, 255, 255, 0.85);
-  --card-hover: rgba(255, 255, 255, 0.95);
-  
-  --primary: #4f46e5;
-  --primary-light: #6366f1;
-  --primary-gradient: linear-gradient(135deg, #4f46e5 0%, #0284c7 100%);
-  --accent: #0284c7;
-  
-  --text-main: #0f172a;
-  --text-muted: #475569;
-  
-  --glass-shadow: 0 10px 25px -5px rgba(79, 70, 229, 0.08), 0 8px 10px -6px rgba(79, 70, 229, 0.04);
-  --hover-shadow: 0 20px 35px -5px rgba(79, 70, 229, 0.18);
+  /* پالت رنگی اختصاصی ارسالی (بدون قرمز / تم فیروزه‌ای-نعنایی مدرن) */
+  --c-1: #f6ffff; /* پس‌زمینه یخی روشن */
+  --c-2: #d3f7f4; /* هاله و لایه‌های شیشه‌ای ملایم */
+  --c-3: #a1ece4; /* بردرها و هایلایت‌ها */
+  --c-4: #4fd3c4; /* رنگ مکمل دکمه‌ها و تگ‌ها */
+  --c-5: #2ba39c; /* رنگ اصلی المان‌ها و هاور */
+  --c-dark-teal: #166460; /* متن‌های اصلی و پرکنتراست */
+  --text-muted: #3a7571;  /* متن‌های توضیحی و ثانویه */
+
+  --card-bg: rgba(255, 255, 255, 0.82);
+  --card-border: rgba(161, 236, 228, 0.65);
+  --shadow-soft: 0 14px 35px -8px rgba(43, 163, 156, 0.12), 0 4px 12px rgba(43, 163, 156, 0.05);
+  --shadow-hover: 0 22px 45px -10px rgba(43, 163, 156, 0.22);
 }
 
 * {
@@ -27,38 +24,42 @@
 }
 
 body {
-  background: var(--bg-gradient);
+  background-color: var(--c-1);
+  background-image: 
+    radial-gradient(at 0% 0%, var(--c-2) 0px, transparent 50%),
+    radial-gradient(at 100% 100%, var(--c-2) 0px, transparent 50%),
+    radial-gradient(at 50% 50%, rgba(161, 236, 228, 0.2) 0px, transparent 70%);
   background-attachment: fixed;
-  color: var(--text-main);
+  color: var(--c-dark-teal);
   min-height: 100vh;
-  line-height: 1.7;
-  padding: 20px 14px;
+  line-height: 1.8;
+  padding: 24px 16px;
 }
 
 .container {
-  max-width: 1180px;
+  max-width: 1240px;
   margin: 0 auto;
 }
 
-/* هدر شیشه‌ای */
+/* هدر لوکس شیشه‌ای */
 header {
   display: flex;
   justify-content: space-between;
   align-items: center;
   background: var(--card-bg);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
   border: 1px solid var(--card-border);
-  padding: 16px 24px;
-  border-radius: 18px;
-  box-shadow: var(--glass-shadow);
-  margin-bottom: 35px;
+  padding: 16px 30px;
+  border-radius: 24px;
+  box-shadow: var(--shadow-soft);
+  margin-bottom: 40px;
 }
 
 .logo {
-  font-size: 1.35rem;
+  font-size: 1.45rem;
   font-weight: 900;
-  color: var(--text-main);
+  color: var(--c-dark-teal);
   text-decoration: none;
   display: flex;
   align-items: center;
@@ -66,14 +67,15 @@ header {
 }
 
 .logo span {
-  background: var(--primary-gradient);
+  color: var(--c-5);
+  background: linear-gradient(135deg, var(--c-5), var(--c-4));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .nav-links {
   display: flex;
-  gap: 18px;
+  gap: 20px;
   list-style: none;
 }
 
@@ -82,77 +84,81 @@ header {
   text-decoration: none;
   font-weight: 600;
   font-size: 0.95rem;
-  transition: color 0.2s ease;
+  transition: all 0.25s ease;
+  padding: 6px 14px;
+  border-radius: 12px;
 }
 
 .nav-links a:hover {
-  color: var(--primary);
+  color: var(--c-dark-teal);
+  background: var(--c-2);
 }
 
 /* هیرو سکشن مدرن */
 .hero {
   text-align: center;
-  margin-bottom: 45px;
-  padding: 0 10px;
+  margin-bottom: 50px;
+  padding: 10px 15px;
 }
 
-.hero-badge {
+.hero-pill {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  background: rgba(79, 70, 229, 0.1);
-  color: var(--primary);
-  font-size: 0.82rem;
+  gap: 8px;
+  background: var(--card-bg);
+  color: var(--c-5);
+  font-size: 0.85rem;
   font-weight: 700;
-  padding: 6px 16px;
+  padding: 7px 18px;
   border-radius: 30px;
-  margin-bottom: 16px;
-  border: 1px solid rgba(79, 70, 229, 0.2);
+  border: 1px solid var(--c-3);
+  box-shadow: 0 4px 15px rgba(79, 211, 196, 0.15);
+  margin-bottom: 18px;
 }
 
 .hero h1 {
-  font-size: 2.3rem;
+  font-size: 2.6rem;
   font-weight: 900;
-  color: var(--text-main);
-  margin-bottom: 12px;
+  color: var(--c-dark-teal);
+  margin-bottom: 15px;
   letter-spacing: -0.5px;
 }
 
 .hero h1 span {
-  background: var(--primary-gradient);
+  background: linear-gradient(135deg, var(--c-5), var(--c-4));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .hero p {
   color: var(--text-muted);
-  font-size: 1rem;
-  max-width: 680px;
+  font-size: 1.1rem;
+  max-width: 720px;
   margin: 0 auto;
 }
 
-/* شبکه پروژه‌ها */
+/* شبکه کادرهای جادار و عریض پروژه‌ها */
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-  gap: 22px;
-  margin-bottom: 45px;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 28px;
+  margin-bottom: 55px;
 }
 
 .project-card {
   background: var(--card-bg);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border: 1px solid var(--card-border);
-  border-radius: 20px;
-  padding: 24px;
-  box-shadow: var(--glass-shadow);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1.5px solid var(--card-border);
+  border-radius: 26px;
+  padding: 30px;
+  box-shadow: var(--shadow-soft);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   position: relative;
   overflow: hidden;
-  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease, border-color 0.3s ease;
 }
 
 .project-card::before {
@@ -161,117 +167,176 @@ header {
   top: 0;
   right: 0;
   left: 0;
-  height: 4px;
-  background: var(--primary-gradient);
-  opacity: 0;
-  transition: opacity 0.25s ease;
+  height: 5px;
+  background: linear-gradient(90deg, var(--c-4), var(--c-5));
+  opacity: 0.6;
+  transition: opacity 0.3s ease, height 0.3s ease;
 }
 
 .project-card:hover {
-  transform: translateY(-5px);
-  box-shadow: var(--hover-shadow);
-  border-color: rgba(79, 70, 229, 0.4);
-  background: var(--card-hover);
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--c-4);
 }
 
 .project-card:hover::before {
   opacity: 1;
+  height: 7px;
 }
 
 .card-top {
   display: flex;
   justify-content: space-between;
-  align-items: flex-start;
-  margin-bottom: 12px;
-  gap: 8px;
+  align-items: center;
+  margin-bottom: 16px;
 }
 
-.project-card h3 {
-  font-size: 1.2rem;
+.card-top h3 {
+  font-size: 1.3rem;
   font-weight: 800;
-  color: var(--text-main);
+  color: var(--c-dark-teal);
 }
 
 .category-tag {
-  font-size: 0.75rem;
-  background: rgba(79, 70, 229, 0.1);
-  color: var(--primary);
-  padding: 4px 10px;
-  border-radius: 12px;
+  font-size: 0.78rem;
+  background: var(--c-2);
+  color: var(--c-dark-teal);
+  padding: 5px 14px;
+  border-radius: 14px;
   font-weight: 700;
+  border: 1px solid var(--c-3);
   white-space: nowrap;
 }
 
-.project-card p {
+/* توضیحات کامل‌تر و طولانی‌تر پروژه‌ها */
+.project-card .desc {
   color: var(--text-muted);
-  font-size: 0.92rem;
+  font-size: 0.95rem;
+  line-height: 1.8;
   margin-bottom: 22px;
-  line-height: 1.7;
 }
 
+.feature-bullets {
+  list-style: none;
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.feature-bullets li {
+  font-size: 0.85rem;
+  color: var(--c-dark-teal);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.feature-bullets li::before {
+  content: '✓';
+  color: var(--c-5);
+  font-weight: 900;
+  background: var(--c-2);
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+}
+
+/* فوتر کارت و دکمه دانلود مدرن */
 .card-footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  border-top: 1px solid rgba(15, 23, 42, 0.07);
-  padding-top: 16px;
+  border-top: 1px solid rgba(161, 236, 228, 0.5);
+  padding-top: 20px;
+  gap: 12px;
 }
 
-.tech-stack {
-  font-size: 0.82rem;
+.tech-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.badge {
+  font-size: 0.75rem;
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--c-5);
+  border: 1px solid var(--c-3);
+  padding: 3px 10px;
+  border-radius: 8px;
   font-weight: 600;
-  color: var(--accent);
 }
 
 .btn-download {
-  background: var(--primary-gradient);
+  background: linear-gradient(135deg, var(--c-5) 0%, var(--c-4) 100%);
   color: #ffffff;
-  padding: 8px 18px;
-  border-radius: 10px;
+  padding: 10px 22px;
+  border-radius: 14px;
   text-decoration: none;
-  font-size: 0.86rem;
-  font-weight: 700;
-  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.25);
-  transition: transform 0.2s, box-shadow 0.2s;
+  font-size: 0.88rem;
+  font-weight: 800;
+  box-shadow: 0 4px 15px rgba(43, 163, 156, 0.28);
+  transition: all 0.25s ease;
+  white-space: nowrap;
 }
 
 .btn-download:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(79, 70, 229, 0.35);
+  box-shadow: 0 8px 22px rgba(43, 163, 156, 0.42);
+  filter: brightness(1.05);
 }
 
-/* فوتر */
+/* فوتر صفحه */
 footer {
   background: var(--card-bg);
-  backdrop-filter: blur(14px);
+  backdrop-filter: blur(16px);
   border: 1px solid var(--card-border);
-  border-radius: 16px;
-  padding: 22px;
+  border-radius: 20px;
+  padding: 24px;
   text-align: center;
   color: var(--text-muted);
-  font-size: 0.88rem;
-  box-shadow: var(--glass-shadow);
+  font-size: 0.9rem;
+  box-shadow: var(--shadow-soft);
 }
 
-/* ریسپانسیو اختصاصی برای گوشی */
-@media (max-width: 650px) {
+/* ریسپانسیو و بهینه‌سازی دقیق موبایل */
+@media (max-width: 768px) {
   body {
-    padding: 12px 8px;
+    padding: 14px 10px;
   }
   header {
     flex-direction: column;
-    padding: 14px;
-    gap: 10px;
-    margin-bottom: 24px;
+    padding: 16px;
+    gap: 12px;
+    border-radius: 18px;
+    margin-bottom: 28px;
   }
   .hero h1 {
-    font-size: 1.65rem;
+    font-size: 1.85rem;
+  }
+  .hero p {
+    font-size: 0.98rem;
   }
   .projects-grid {
     grid-template-columns: 1fr;
-    gap: 15px;
+    gap: 18px;
   }
   .project-card {
-    padding: 18px;
+    padding: 22px;
+    border-radius: 20px;
+  }
+  .card-footer {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+  }
+  .btn-download {
+    text-align: center;
+    padding: 12px;
   }
 }
