@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PyForge - پلتفرم توسعه پایتون</title>
     <link rel="stylesheet" href="style.css">
-    <!-- فونت وزیرمتن برای زیبایی متن‌های فارسی -->
     <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -13,38 +12,41 @@
     <!-- هدر و نوبار بالا -->
     <header class="navbar">
         <div class="nav-right">
-            <a href="#" class="logo">
-                <span class="logo-icon">立方</span> PyForge
+            <a href="index.html" class="logo">
+                <span class="logo-icon">Py</span> PyForge
             </a>
         </div>
         <nav class="nav-links">
-            <a href="#" class="active">خانه</a>
-            <a href="#">پروژه‌ها</a>
+            <a href="index.html" class="active">خانه</a>
+            <a href="#projects">پروژه‌ها</a>
             <a href="#">مستندات</a>
             <a href="#">درباره ما</a>
             <a href="#">تماس با ما</a>
         </nav>
         <div class="nav-left">
             <div class="search-box">
-                <input type="text" placeholder="جستجو در پروژه‌ها...">
+                <input type="text" id="searchInput" placeholder="جستجو در پروژه‌ها...">
                 <span class="search-icon">🔍</span>
             </div>
-            <a href="#" class="btn-library">📁 کتابخانه</a>
+            <a href="#projects" class="btn-library">📁 کتابخانه</a>
         </div>
     </header>
 
-    <!-- هیرو سکشن (بخش معرفی اصلی) -->
+    <!-- هیرو سکشن -->
     <section class="hero-section">
         <div class="hero-content">
             <h1>به <span>PyForge</span> خوش آمدید!</h1>
             <p>پلتفرم قدرتمند متن‌باز برای توسعه، مدیریت و اشتراک‌گذاری پروژه‌های پایتون.</p>
             <div class="hero-buttons">
-                <a href="#" class="btn-primary">مشاهده پروژه‌ها ‹</a>
+                <a href="#projects" class="btn-primary">مشاهده پروژه‌ها ‹</a>
                 <a href="#" class="btn-secondary">مطالعه مستندات 📖</a>
             </div>
         </div>
         <div class="hero-image">
-            <div class="python-3d-graphic">
+            <!-- قرار دادن تصویر دلخواه شما در ریشه با نام image.webp یا آدرس آن -->
+            <img src="image.webp" alt="PyForge Logo" class="hero-img-file" onerror="this.style.display='none'; document.getElementById('fallback-graphic').style.display='flex';">
+            
+            <div id="fallback-graphic" class="python-3d-graphic" style="display:none;">
                 <div class="cube-badge">&lt;/&gt;</div>
                 <div class="python-logo-symbol">🐍</div>
                 <div class="gear-icon">⚙️</div>
@@ -53,64 +55,136 @@
     </section>
 
     <!-- بخش آخرین پروژه‌ها -->
-    <section class="projects-section">
+    <section class="projects-section" id="projects">
         <div class="section-header">
-            <h2>آخرین پروژه‌ها</h2>
-            <p>برترین پروژه‌های جامعه PyForge را کاوش کنید.</p>
+            <h2>مخزن جامع پروژه‌ها</h2>
+            <p>برترین پروژه‌های جامعه PyForge را کاوش و دانلود کنید.</p>
         </div>
 
-        <div class="projects-grid">
-            <!-- کارت ۱ -->
-            <div class="project-card">
-                <div class="card-icon cli-icon">&gt;_</div>
-                <h3>PyCLI Pro</h3>
-                <p>پک رابط خط فرمان قدرتمند و ساده برای مدیریت پروژه‌های پایتون.</p>
+        <div class="projects-grid" id="projectsGrid">
+            <!-- پروژه ۱: Easy CMD -->
+            <div class="project-card" data-title="easy cmd خط فرمان">
+                <div class="card-icon">&gt;_</div>
+                <h3>Easy CMD</h3>
+                <p>محیط خط فرمان ساده و کاربردی برای اجرای دستورات پایتون و سیستم.</p>
                 <div class="card-footer">
                     <span class="rating">⭐ 4.8</span>
                     <span class="downloads">📥 12.5k</span>
-                    <span class="tag">ابزار</span>
+                    <a href="#" class="tag">دانلود</a>
                 </div>
             </div>
 
-            <!-- کارت ۲ -->
-            <div class="project-card">
-                <div class="card-icon analytics-icon">📊</div>
-                <h3>PyAnalytics</h3>
-                <p>ابزاری برای تحلیل و مصورسازی داده‌ها با پایتون.</p>
+            <!-- پروژه ۲: Download From YouTube -->
+            <div class="project-card" data-title="download from youtube دانلود از یوتیوب">
+                <div class="card-icon">📥</div>
+                <h3>Download From YouTube</h3>
+                <p>ابزار گرافیکی سریع برای دانلود ویدیوها و لیست‌های پخش یوتیوب.</p>
                 <div class="card-footer">
-                    <span class="rating">⭐ 4.7</span>
-                    <span class="downloads">📥 8.3k</span>
-                    <span class="tag data-tag">تحلیل داده</span>
+                    <span class="rating">⭐ 4.9</span>
+                    <span class="downloads">📥 24.1k</span>
+                    <a href="download from youtube.rar" class="tag">دانلود</a>
                 </div>
             </div>
 
-            <!-- کارت ۳ -->
-            <div class="project-card">
-                <div class="card-icon ui-icon">📦</div>
-                <h3>PyForge-UI</h3>
-                <p>قالب رابط کاربری مدرن برای برنامه‌های پایتون.</p>
+            <!-- پروژه ۳: PyVault 2 -->
+            <div class="project-card" data-title="pyvault 2 پای‌ولت ۲ مدیریت رمز عبور">
+                <div class="card-icon">🔐</div>
+                <h3>PyVault 2</h3>
+                <p>نسخه پیشرفته گاوصندوق دیجیتال و مدیریت امن اطلاعات و کلمات عبور.</p>
                 <div class="card-footer">
                     <span class="rating">⭐ 4.9</span>
                     <span class="downloads">📥 15.2k</span>
-                    <span class="tag ui-tag">رابط کاربری</span>
+                    <a href="#" class="tag">دانلود</a>
                 </div>
             </div>
 
-            <!-- کارت ۴ -->
-            <div class="project-card">
-                <div class="card-icon cloud-icon">☁️</div>
-                <h3>PyCloud</h3>
-                <p>راهکاری برای اشتراک‌گذار و مدیریت برنامه‌ها در فضای ابری.</p>
+            <!-- پروژه ۴: Database Reader -->
+            <div class="project-card" data-title="database reader خواننده پایگاه داده">
+                <div class="card-icon">📊</div>
+                <h3>Database Reader</h3>
+                <p>ابزار سبک برای اتصال، مشاهده و کوئری‌زدن سریع به پایگاه‌های داده مختلف.</p>
+                <div class="card-footer">
+                    <span class="rating">⭐ 4.7</span>
+                    <span class="downloads">📥 8.3k</span>
+                    <a href="#" class="tag">دانلود</a>
+                </div>
+            </div>
+
+            <!-- پروژه ۵: Supermarket App -->
+            <div class="project-card" data-title="supermarket app سوپرمارکت فروشگاهی">
+                <div class="card-icon">🛒</div>
+                <h3>Supermarket App</h3>
+                <p>سیستم کامل مدیریت فروشگاه، انبارداری و فاکتور فروش.</p>
                 <div class="card-footer">
                     <span class="rating">⭐ 4.6</span>
-                    <span class="downloads">📥 9.1k</span>
-                    <span class="tag cloud-tag">ابر</span>
+                    <span class="downloads">📥 9.8k</span>
+                    <a href="#" class="tag">دانلود</a>
+                </div>
+            </div>
+
+            <!-- پروژه ۶: RGB Color Picker -->
+            <div class="project-card" data-title="rgb color picker انتخابگر رنگ">
+                <div class="card-icon">🎨</div>
+                <h3>انتخابگر رنگ RGB</h3>
+                <p>ابزار کاربردی طراحان برای استخراج و تبدیل کدهای رنگی تصویر و صفحه.</p>
+                <div class="card-footer">
+                    <span class="rating">⭐ 4.8</span>
+                    <span class="downloads">📥 11.0k</span>
+                    <a href="rgb-color-picker.html" class="tag">مشاهده</a>
+                </div>
+            </div>
+
+            <!-- پروژه ۷: PyVault (نسخه اول) -->
+            <div class="project-card" data-title="pyvault پای‌ولت رمز عبور">
+                <div class="card-icon">🔒</div>
+                <h3>PyVault</h3>
+                <p>مدیریت امن رمزهای عبور با رمزنگاری پیشرفته داده‌ها.</p>
+                <div class="card-footer">
+                    <span class="rating">⭐ 4.7</span>
+                    <span class="downloads">📥 7.5k</span>
+                    <a href="#" class="tag">دانلود</a>
+                </div>
+            </div>
+
+            <!-- پروژه ۸: User Auth Framework -->
+            <div class="project-card" data-title="user auth framework احراز هویت کاربران">
+                <div class="card-icon">👤</div>
+                <h3>User Auth Framework</h3>
+                <p>چارچوب استاندارد احراز هویت، ثبت‌نام و مدیریت سطح دسترسی کاربران.</p>
+                <div class="card-footer">
+                    <span class="rating">⭐ 4.9</span>
+                    <span class="downloads">📥 14.3k</span>
+                    <a href="#" class="tag">دانلود</a>
+                </div>
+            </div>
+
+            <!-- پروژه ۹: Geometric Patterns -->
+            <div class="project-card" data-title="رسم الگوهای هندسی و گل گرافیک">
+                <div class="card-icon">🌸</div>
+                <h3>رسم الگوهای هندسی و گل</h3>
+                <p>برنامه گرافیکی پایتون برای ترسیم طرح‌های اسلیمی و هندسی شگفت‌انگیز.</p>
+                <div class="card-footer">
+                    <span class="rating">⭐ 4.8</span>
+                    <span class="downloads">📥 10.2k</span>
+                    <a href="#" class="tag">دانلود</a>
+                </div>
+            </div>
+
+            <!-- پروژه ۱۰: Python Calculator -->
+            <div class="project-card" data-title="ماشین حساب پایتون calculator">
+                <div class="card-icon">🔢</div>
+                <h3>ماشین حساب پایتون</h3>
+                <p>ماشین حساب مهندسی و ساده با رابط کاربری گرافیکی مدرن.</p>
+                <div class="card-footer">
+                    <span class="rating">⭐ 4.7</span>
+                    <span class="downloads">📥 18.6k</span>
+                    <a href="#" class="tag">دانلود</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- بنر پایینی (CTA) -->
+    <!-- بنر پایینی CTA -->
     <section class="cta-banner">
         <div class="cta-content">
             <div class="cta-icon">🚀</div>
@@ -119,8 +193,28 @@
                 <p>ابزارهای حرفه‌ای برای توسعه سریع‌تر و هوشمندانه‌تر</p>
             </div>
         </div>
-        <a href="#" class="btn-cta">همین حال شروع کنید ›</a>
+        <a href="#projects" class="btn-cta">همین حال شروع کنید ›</a>
     </section>
 
+    <!-- اسکریپت جستجوی زنده -->
+    <script>
+        const searchInput = document.getElementById('searchInput');
+        const projectCards = document.querySelectorAll('.project-card');
+
+        searchInput.addEventListener('input', function(e) {
+            const term = e.target.value.toLowerCase().trim();
+            projectCards.forEach(card => {
+                const keywords = card.getAttribute('data-title').toLowerCase();
+                const titleText = card.querySelector('h3').textContent.toLowerCase();
+                const descText = card.querySelector('p').textContent.toLowerCase();
+                
+                if (keywords.includes(term) || titleText.includes(term) || descText.includes(term)) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        });
+    </script>
 </body>
 </html>
