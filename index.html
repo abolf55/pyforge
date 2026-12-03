@@ -3,396 +3,189 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PyForge — اکوسیستم تخصصی نرم‌افزارهای مهندسی پایتون</title>
-  <link rel="stylesheet" href="style.css?v=8">
-  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
+  <title>PyForge — مجموعه پروژه‌های پایتون</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- لایه‌های متحرک پس‌زمینه و جلوه اسکن سایبرنتیک -->
-  <canvas id="hud-canvas"></canvas>
-  <div class="scanline-overlay"></div>
-  <div class="ambient-lights">
-    <div class="light-beacon beacon-1"></div>
-    <div class="light-beacon beacon-2"></div>
-  </div>
-
   <div class="container">
-
-    <!-- نوار ناوبری تله‌متری -->
-    <header class="hud-navbar">
-      <nav class="nav-glass-bar">
-        <a href="index.html" class="brand-core">
-          <div class="brand-symbol">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#020408" stroke-width="2.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-          </div>
-          <span class="brand-title">Py<span>Forge</span></span>
-        </a>
-
-        <div class="telemetry-status">
-          <div class="status-pill">
-            <span class="beacon-dot"></span>
-            <span>SYSTEM ONLINE // VER 3.4</span>
-          </div>
-        </div>
-
-        <div class="nav-actions">
-          <a href="https://github.com/abolf55" target="_blank" class="btn-github">
-            <span>GIT_HUB</span>
-            <span>↗</span>
-          </a>
-        </div>
-      </nav>
+    
+    <!-- هدر سایت -->
+    <header>
+      <a href="index.html" class="logo">Py<span>Forge</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">صفحه اصلی</a></li>
+        <li><a href="https://github.com/abolf55" target="_blank">گیت‌هاب</a></li>
+      </ul>
     </header>
 
-    <!-- هیرو سکشن سایبرنتیک با شبیه‌ساز زنده ترمینال -->
-    <section class="cyber-hero">
-      <div class="hero-content">
-        <span class="hero-tag">HIGH-PERFORMANCE ARCHITECTURE</span>
-        <h1 class="hero-headline">
-          زیرساخت ابزارهای پیشرفته پایتون با <span class="glow-word">PyForge</span>
-        </h1>
-        <p class="hero-desc">
-          کلکسیونی نامتعارف از نرم‌افزارهای دسکتاپ مستقل، خزانه‌های رمزنگاری کلید و ماژول‌های اتوماسیون سیستمی؛ ساخته‌شده با معماری سبک، کاملاً ایزوله و بدون اتکا به فضای ابری.
-        </p>
-      </div>
-
-      <!-- ترمینال شبیه‌ساز زنده پایتون -->
-      <div class="interactive-shell">
-        <div class="shell-header">
-          <div class="shell-dots">
-            <span></span><span></span><span></span>
-          </div>
-          <div class="shell-title">bash — pyforge@nexus:~</div>
-        </div>
-        <div class="shell-body">
-          <div class="shell-line"><span class="py-prompt">user@forge:~$</span> <span class="py-cmd">python -m pyforge.core --init</span></div>
-          <div class="shell-line"><span class="py-res">[+] Loading Security & GUI Modules... 100%</span></div>
-          <div class="shell-line"><span class="py-prompt">user@forge:~$</span> <span class="py-cmd">pyvault-cli --crypto-cipher AES-256-GCM</span></div>
-          <div class="shell-line"><span class="py-res">[✓] Local Vault Initialized (Zero Leak Detected)</span></div>
-          <div class="shell-line"><span class="py-prompt">user@forge:~$</span> <span class="py-cmd">pyforge --status</span> <span class="cursor-blink"></span></div>
-        </div>
-      </div>
+    <!-- هیرو سکشن -->
+    <section class="hero">
+      <h1>مجموعه پروژه‌ها و ابزارهای پایتون</h1>
+      <p>مجموعه‌ای کاربردی و منظم از اپلیکیشن‌های دسکتاپ، ابزارهای خط فرمان و پروژه‌های متن‌باز پایتون.</p>
     </section>
 
-    <!-- کنترل‌بار و تب‌های دسته‌بندی فیلتر -->
-    <div class="control-rack">
-      <h2 class="rack-title">مخزن مرکزی اپلیکیشن‌ها</h2>
-      <div class="filter-segments">
-        <button class="seg-btn active" onclick="applyFilter('all')">همه (۱۰)</button>
-        <button class="seg-btn" onclick="applyFilter('sec')">امنیت و رمزنگاری</button>
-        <button class="seg-btn" onclick="applyFilter('gui')">اپلیکیشن‌های دسکتاپ</button>
-        <button class="seg-btn" onclick="applyFilter('tools')">ابزارها و CLI</button>
-      </div>
-    </div>
+    <!-- لیست پروژه‌ها -->
+    <main class="projects-grid">
 
-    <!-- شبکه بنتو غیرخطی و نامتقارن (Bento Nexus) -->
-    <main class="nexus-grid">
-
-      <!-- ۱. PyVault 2 (کارت پرچمدار ۸ ستونه) -->
-      <article class="nexus-card col-8" data-category="sec">
-        <div class="spotlight-flare"></div>
+      <!-- ۱. PyVault 2 -->
+      <article class="project-card">
         <div>
-          <div class="card-topbar">
-            <span class="sys-tag">SECURITY MASTER</span>
-            <div class="card-glyph">🔐</div>
+          <div class="card-top">
+            <h3>PyVault 2 — مدیریت پسورد</h3>
+            <span class="category-tag">امنیت</span>
           </div>
-          <h3>PyVault 2 — خزانه‌داری و مدیریت پسورد دسکتاپ</h3>
-          <p class="card-summary">
-            سامانه‌ای مدرن برای ذخیره‌سازی، ویرایش و مدیریت کلیدهای اعتباری و پسوردهای شخصی با دیتابیس لوکال رمزنگاری‌شده بدون هیچ‌گونه نیاز به اینترنت.
-          </p>
-          <div class="arch-preview">
-            <b>ENGINE:</b> SQLite Native + CustomTkinter Dark HUD<br>
-            <b>SECURITY:</b> AES Zero-Knowledge Cryptographic Lock
-          </div>
+          <p>سامانه ایزوله و مستقل برای ذخیره‌سازی و مدیریت امن رمزهای عبور به صورت محلی و بدون نیاز به اینترنت.</p>
         </div>
-        <div>
-          <div class="stack-capsules">
-            <span class="stack-capsule">CustomTkinter</span>
-            <span class="stack-capsule">SQLite3</span>
-            <span class="stack-capsule">Cryptography</span>
-          </div>
-          <a href="projects/pyvault-2.html" class="card-btn">
-            <span>بررسی مشخصات فنی و دریافت</span>
-            <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 12H5m0 0l7 7m-7-7l7-7"/></svg>
-          </a>
+        <div class="card-footer">
+          <span class="tech-stack">Tkinter / SQLite</span>
+          <a href="projects/pyvault-2.html" class="btn-download">مشاهده و دانلود</a>
         </div>
       </article>
 
-      <!-- ۲. Download From YouTube (کارت ۴ ستونه) -->
-      <article class="nexus-card col-4" data-category="gui">
-        <div class="spotlight-flare"></div>
+      <!-- ۲. Download From YouTube -->
+      <article class="project-card">
         <div>
-          <div class="card-topbar">
-            <span class="sys-tag">MEDIA PARSER</span>
-            <div class="card-glyph">🎥</div>
+          <div class="card-top">
+            <h3>Download From YouTube</h3>
+            <span class="category-tag">رسانه</span>
           </div>
-          <h3>Download From YouTube</h3>
-          <p class="card-summary">
-            موتور چندنخی برای استخراج ویدیو و صدا با تفکیک کیفیت‌های مختلف و مانیتورینگ بلادرنگ دانلود.
-          </p>
+          <p>برنامه دسکتاپ با رابط کاربری اختصاصی برای استخراج ویدیو و صوت از یوتیوب با بالاترین کیفیت.</p>
         </div>
-        <div>
-          <div class="stack-capsules">
-            <span class="stack-capsule">yt-dlp Engine</span>
-            <span class="stack-capsule">Tkinter GUI</span>
-          </div>
-          <a href="projects/youtube-downloader.html" class="card-btn">
-            <span>دریافت برنامه</span>
-            <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 12H5m0 0l7 7m-7-7l7-7"/></svg>
-          </a>
+        <div class="card-footer">
+          <span class="tech-stack">yt-dlp / Tkinter</span>
+          <a href="projects/youtube-downloader.html" class="btn-download">مشاهده و دانلود</a>
         </div>
       </article>
 
-      <!-- ۳. Supermarket System (کارت ۸ ستونه) -->
-      <article class="nexus-card col-8" data-category="gui">
-        <div class="spotlight-flare"></div>
+      <!-- ۳. Supermarket App -->
+      <article class="project-card">
         <div>
-          <div class="card-topbar">
-            <span class="sys-tag">ENTERPRISE GUI</span>
-            <div class="card-glyph">🛒</div>
+          <div class="card-top">
+            <h3>Supermarket App</h3>
+            <span class="category-tag">دسکتاپ</span>
           </div>
-          <h3>مدیریت فروشگاهی Supermarket App</h3>
-          <p class="card-summary">
-            نرم‌افزار جامع مدیریت حسابداری، صدور آنی فاکتور فروش و ثبت کالاها با رابط کاربری تیره و بهینه جهت تسریع فرآیند تراکنش‌های فروشگاهی.
-          </p>
-          <div class="arch-preview">
-            <b>DATA LAYER:</b> Local Persistent Storage Engine<br>
-            <b>FEATURES:</b> Barcode Scanner Support & Instant Receipt Printer
-          </div>
+          <p>نرم‌افزار جامع مدیریت فروشگاه و سوپرمارکت با امکان ثبت اقلام، فاکتور و گزارش‌گیری محلی.</p>
         </div>
-        <div>
-          <div class="stack-capsules">
-            <span class="stack-capsule">CustomTkinter</span>
-            <span class="stack-capsule">Data Structs</span>
-            <span class="stack-capsule">High-DPI</span>
-          </div>
-          <a href="projects/supermarket.html" class="card-btn">
-            <span>مشاهده سیستم و دانلود</span>
-            <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 12H5m0 0l7 7m-7-7l7-7"/></svg>
-          </a>
+        <div class="card-footer">
+          <span class="tech-stack">CustomTkinter</span>
+          <a href="projects/supermarket.html" class="btn-download">مشاهده و دانلود</a>
         </div>
       </article>
 
-      <!-- ۴. Easy CMD (کارت ۴ ستونه) -->
-      <article class="nexus-card col-4" data-category="tools">
-        <div class="spotlight-flare"></div>
+      <!-- ۴. Easy CMD -->
+      <article class="project-card">
         <div>
-          <div class="card-topbar">
-            <span class="sys-tag">CLI SUITE</span>
-            <div class="card-glyph">⚡</div>
+          <div class="card-top">
+            <h3>Easy CMD</h3>
+            <span class="category-tag">ابزار CLI</span>
           </div>
-          <h3>Easy CMD</h3>
-          <p class="card-lead card-summary">
-            کنسول سبک و بهینه خط فرمان برای مدیریت تسک‌های سیستمی و عیب‌یابی شبکه در سریع‌ترین زمان ممکن.
-          </p>
+          <p>جعبه‌ابزار خط فرمان چندمنظوره برای اتوماسیون وظایف سیستمی و عیب‌یابی سریع.</p>
         </div>
-        <div>
-          <div class="stack-capsules">
-            <span class="stack-capsule">Python Core</span>
-            <span class="stack-capsule">OS Interfaces</span>
-          </div>
-          <a href="projects/easy-cmd.html" class="card-btn">
-            <span>دریافت ابزار</span>
-            <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 12H5m0 0l7 7m-7-7l7-7"/></svg>
-          </a>
+        <div class="card-footer">
+          <span class="tech-stack">Python Core</span>
+          <a href="projects/easy-cmd.html" class="btn-download">مشاهده و دانلود</a>
         </div>
       </article>
 
       <!-- ۵. Database Reader -->
-      <article class="nexus-card col-4" data-category="tools">
-        <div class="spotlight-flare"></div>
+      <article class="project-card">
         <div>
-          <div class="card-topbar">
-            <span class="sys-tag">DATABASE</span>
-            <div class="card-glyph">🗄️</div>
+          <div class="card-top">
+            <h3>Database Reader</h3>
+            <span class="category-tag">دیتابیس</span>
           </div>
-          <h3>Database Reader</h3>
-          <p class="card-summary">
-            مشاهده‌گر مستقل ساختار جداول دیتابیس SQLite بدون نیاز به نصب نرم‌افزارهای خارجی حجیم.
-          </p>
+          <p>نرم‌افزار سریع و سبک برای خواندن، جستجو و نمایش ساختاریافته محتوای جداول SQLite.</p>
         </div>
-        <div>
-          <div class="stack-capsules">
-            <span class="stack-capsule">SQLite3</span>
-            <span class="stack-capsule">Data-Grid</span>
-          </div>
-          <a href="projects/database-viewer.html" class="card-btn">
-            <span>دریافت فایل</span>
-            <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 12H5m0 0l7 7m-7-7l7-7"/></svg>
-          </a>
+        <div class="card-footer">
+          <span class="tech-stack">Python / SQLite</span>
+          <a href="projects/database-viewer.html" class="btn-download">مشاهده و دانلود</a>
         </div>
       </article>
 
       <!-- ۶. User Auth Framework -->
-      <article class="nexus-card col-4" data-category="sec">
-        <div class="spotlight-flare"></div>
+      <article class="project-card">
         <div>
-          <div class="card-topbar">
-            <span class="sys-tag">AUTH SUITE</span>
-            <div class="card-glyph">👤</div>
+          <div class="card-top">
+            <h3>User Auth Framework</h3>
+            <span class="category-tag">امنیت</span>
           </div>
-          <h3>User Auth Framework</h3>
-          <p class="card-summary">
-            ماژول منعطف مدیریت کاربران، ساخت اکانت و اعتبارسنجی هش پسوردها در برنامه‌های پایتون.
-          </p>
+          <p>چارچوب پایه برای سیستم‌های ثبت‌نام، ورود و احراز هویت دسکتاپ بر بستر پایگاه داده محلی.</p>
         </div>
-        <div>
-          <div class="stack-capsules">
-            <span class="stack-capsule">SHA-256</span>
-            <span class="stack-capsule">Auth Logic</span>
-          </div>
-          <a href="projects/user-auth.html" class="card-btn">
-            <span>بررسی مشخصات</span>
-            <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 12H5m0 0l7 7m-7-7l7-7"/></svg>
-          </a>
+        <div class="card-footer">
+          <span class="tech-stack">Auth / SQLite</span>
+          <a href="projects/user-auth.html" class="btn-download">مشاهده و دانلود</a>
         </div>
       </article>
 
       <!-- ۷. انتخابگر رنگ RGB -->
-      <article class="nexus-card col-4" data-category="tools">
-        <div class="spotlight-flare"></div>
+      <article class="project-card">
         <div>
-          <div class="card-topbar">
-            <span class="sys-tag">DEV TOOL</span>
-            <div class="card-glyph">🎨</div>
+          <div class="card-top">
+            <h3>انتخابگر رنگ RGB</h3>
+            <span class="category-tag">وب‌تولز</span>
           </div>
-          <h3>انتخابگر رنگ RGB</h3>
-          <p class="card-summary">
-            ابزار تحت وب سریع و بدون لگ برای ساخت کدهای HEX و پیش‌نمایش بلادرنگ پالت‌های رنگی.
-          </p>
+          <p>ابزار تحت وب سریع و زیبا برای انتخاب و تبدیل کدهای رنگی HEX و RGB با قابلیت کپی آسان.</p>
         </div>
-        <div>
-          <div class="stack-capsules">
-            <span class="stack-capsule">Vanilla JS</span>
-            <span class="stack-capsule">CSS3 Core</span>
-          </div>
-          <a href="projects/rgb-color-picker.html" class="card-btn">
-            <span>اجرای ابزار</span>
-            <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 12H5m0 0l7 7m-7-7l7-7"/></svg>
-          </a>
+        <div class="card-footer">
+          <span class="tech-stack">HTML / JS</span>
+          <a href="projects/rgb-color-picker.html" class="btn-download">مشاهده و دانلود</a>
         </div>
       </article>
 
       <!-- ۸. PyVault Classic -->
-      <article class="nexus-card col-4" data-category="sec">
-        <div class="spotlight-flare"></div>
+      <article class="project-card">
         <div>
-          <div class="card-topbar">
-            <span class="sys-tag">LEGACY</span>
-            <div class="card-glyph">🔒</div>
+          <div class="card-top">
+            <h3>PyVault Classic</h3>
+            <span class="category-tag">امنیت</span>
           </div>
-          <h3>PyVault Classic</h3>
-          <p class="card-summary">
-            اولین نسخه از گاوصندوق دسکتاپ با رابط کاربری ساده، بهینه و بدون حاشیه.
-          </p>
+          <p>نسخه کلاسیک گاوصندوق رمز عبور دسکتاپ با رابط کاربری ساده، تیره و مینیمال.</p>
         </div>
-        <div>
-          <div class="stack-capsules">
-            <span class="stack-capsule">Tkinter</span>
-            <span class="stack-capsule">File Storage</span>
-          </div>
-          <a href="projects/pyvault.html" class="card-btn">
-            <span>مشاهده جزئیات</span>
-            <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 12H5m0 0l7 7m-7-7l7-7"/></svg>
-          </a>
+        <div class="card-footer">
+          <span class="tech-stack">CustomTkinter</span>
+          <a href="projects/pyvault.html" class="btn-download">مشاهده و دانلود</a>
         </div>
       </article>
 
       <!-- ۹. رسم الگوهای هندسی -->
-      <article class="nexus-card col-4" data-category="tools">
-        <div class="spotlight-flare"></div>
+      <article class="project-card">
         <div>
-          <div class="card-topbar">
-            <span class="sys-tag">TURTLE ART</span>
-            <div class="card-glyph">📐</div>
+          <div class="card-top">
+            <h3>رسم الگوهای هندسی و گل</h3>
+            <span class="category-tag">گرافیک</span>
           </div>
-          <h3>رسم الگوهای هندسی و گل</h3>
-          <p class="card-summary">
-            الگوریتم‌های محاسباتی گرافیکی برای مصورسازی اشکال پیچیده ریاضی با موتور لاک‌پشت.
-          </p>
+          <p>تولید طرح‌ها و موتیف‌های ریاضیاتی چشم‌نواز با استفاده از ماژول گرافیکی Turtle.</p>
         </div>
-        <div>
-          <div class="stack-capsules">
-            <span class="stack-capsule">Turtle</span>
-            <span class="stack-capsule">Maths</span>
-          </div>
-          <a href="projects/turtle-art.html" class="card-btn">
-            <span>مشاهده کدها</span>
-            <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 12H5m0 0l7 7m-7-7l7-7"/></svg>
-          </a>
+        <div class="card-footer">
+          <span class="tech-stack">Turtle Math</span>
+          <a href="projects/turtle-art.html" class="btn-download">مشاهده و دانلود</a>
         </div>
       </article>
 
       <!-- ۱۰. ماشین حساب پایتون -->
-      <article class="nexus-card col-4" data-category="gui">
-        <div class="spotlight-flare"></div>
+      <article class="project-card">
         <div>
-          <div class="card-topbar">
-            <span class="sys-tag">CALC CORE</span>
-            <div class="card-glyph">🔢</div>
+          <div class="card-top">
+            <h3>ماشین حساب پایتون</h3>
+            <span class="category-tag">ابزار</span>
           </div>
-          <h3>ماشین حساب مدرن</h3>
-          <p class="card-summary">
-            رابط دسکتاپ دقیق و تمیز برای انجام محاسبات سریع و بدون وقفه.
-          </p>
+          <p>ماشین حساب دسکتاپ با رابط کاربری مرتب و اجرای سریع محاسبات استاندارد.</p>
         </div>
-        <div>
-          <div class="stack-capsules">
-            <span class="stack-capsule">Tkinter</span>
-            <span class="stack-capsule">Math Eval</span>
-          </div>
-          <a href="projects/calculator.html" class="card-btn">
-            <span>دریافت برنامه</span>
-            <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 12H5m0 0l7 7m-7-7l7-7"/></svg>
-          </a>
+        <div class="card-footer">
+          <span class="tech-stack">Tkinter / Math</span>
+          <a href="projects/calculator.html" class="btn-download">مشاهده و دانلود</a>
         </div>
       </article>
 
     </main>
 
-    <!-- فوتر با وضعیت شبکه -->
-    <footer class="nexus-footer">
-      <div class="foot-stats">
-        <span>ARCH://</span> 100% OFFLINE ZERO-DEPENDENCY SUITE
-      </div>
-      <div class="foot-stats">
-        PYFORGE PROTOCOL © 2026 — <span>ALL RIGHTS RESERVED</span>
-      </div>
+    <!-- فوتر -->
+    <footer>
+      <p>© 2026 PyForge — تمامی حقوق محفوظ است.</p>
     </footer>
 
   </div>
 
-  <!-- اسکریپت کانواس ذرات ماتریسی و انیمیشن سه‌بعدی کارت‌ها -->
-  <script>
-    // ۱. ردیابی ماوس روی کارت‌ها (Spotlight و خم شدن سه بعدی)
-    const cards = document.querySelectorAll('.nexus-card');
-    cards.forEach(card => {
-      card.addEventListener('mousemove', e => {
-        const rect = card.getBoundingClientRect();
-        const x = e.clientX - rect.left;
-        const y = e.clientY - rect.top;
-        card.style.setProperty('--mouse-x', `${x}px`);
-        card.style.setProperty('--mouse-y', `${y}px`);
-
-        // افکت Tilting ۳ بعدی خفیف
-        const centerX = rect.width / 2;
-        const centerY = rect.height / 2;
-        const rotateX = ((y - centerY) / centerY) * -5;
-        const rotateY = ((x - centerX) / centerX) * 5;
-        card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-6px)`;
-      });
-
-      card.addEventListener('mouseleave', () => {
-        card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(0)';
-      });
-    });
-
-    // ۲. فیلتر دسته‌بندی
-    function applyFilter(category) {
-      document.querySelectorAll('.seg-btn').forEach(btn => btn.classList.remove('active'));
-      event.target.classList.add('active');
-
-      cards.forEach(card => {
-        if (category === 'all' || card.getAttribute('data-category') === category) {
-          card.style.displ
+</body>
+</html>
