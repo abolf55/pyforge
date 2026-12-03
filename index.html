@@ -1,254 +1,289 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PyForge — پلتفرم نرم‌افزارها و ابزارهای پایتون</title>
-    <link rel="stylesheet" href="style.css?v=3">
-    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PyForge — پلتفرم نرم‌افزارها و ابزارهای پایتون</title>
+  <link rel="stylesheet" href="style.css?v=5">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <div class="ambient-glow glow-top"></div>
-    <div class="ambient-glow glow-bottom"></div>
+  <div class="container">
+    <!-- ناوبری لوکس شیشه‌ای -->
+    <nav class="main-nav">
+      <a href="index.html" class="logo">
+        <span>PyForge</span>
+      </a>
+      <div class="nav-links">
+        <a href="#projects" class="nav-link active">پروژه‌ها</a>
+        <a href="https://github.com/abolf55" target="_blank" class="nav-btn-git">گیت‌هاب سازنده</a>
+      </div>
+    </nav>
 
-    <div class="container">
-        <!-- ناوبری لوکس شیشه‌ای -->
-        <nav class="main-nav">
-            <a href="index.html" class="logo">
-                <span class="logo-icon">⚡</span>
-                <span class="logo-text">Py<span>Forge</span></span>
+    <!-- بخش معرفی هیرو -->
+    <header class="home-hero">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        اکوسیستم تخصصی ابزارهای متن‌باز و دسکتاپ
+      </div>
+      <h1 class="hero-title">
+        مهندسی کدهای پایتون در <span class="highlight">PyForge</span>
+      </h1>
+      <p class="hero-desc">
+        مجموعه‌ای طراحی‌شده از اپلیکیشن‌های دسکتاپ، اتوماسیون سیستمی و ابزارهای کاربردی پایتون با تمرکز بر کارایی بالا و ظاهر مدرن.
+      </p>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number">10+</span>
+          <span class="stat-label">ابزار آماده</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">Pure Python</span>
+          <span class="stat-label">توسعه ماژولار</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">100%</span>
+          <span class="stat-label">متن‌باز و رایگان</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- بخش شبکه پروژه‌ها -->
+    <main id="projects" class="showcase-section">
+      <div class="section-header">
+        <h2>کاوش در پروژه‌ها</h2>
+        <p>نرم‌افزار مورد نظر خود را انتخاب کرده و مستندات و فایل نصبی آن را دریافت کنید.</p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- پروژه ۱: Easy CMD -->
+        <article class="project-card">
+          <div>
+            <div class="card-top">
+              <span class="category-badge">CLI Tool</span>
+              <span class="card-icon">⚡</span>
+            </div>
+            <h3>Easy CMD</h3>
+            <p class="card-text">جعبه‌ابزار خط فرمان چندمنظوره برای اتوماسیون وظایف سیستمی و دسترسی سریع به ابزارهای شبکه.</p>
+          </div>
+          <div>
+            <div class="card-tags">
+              <span class="tag">Python</span>
+              <span class="tag">CMD</span>
+            </div>
+            <a href="projects/easy-cmd.html" class="card-btn">
+              <span>مشاهده و دانلود</span>
+              <span>←</span>
             </a>
-            <div class="nav-links">
-                <a href="#projects" class="nav-link active">پروژه‌ها</a>
-                <a href="https://github.com/abolf55" target="_blank" class="nav-btn-git">گیت‌هاب سازنده</a>
+          </div>
+        </article>
+
+        <!-- پروژه ۲: YouTube Downloader -->
+        <article class="project-card">
+          <div>
+            <div class="card-top">
+              <span class="category-badge">Media / GUI</span>
+              <span class="card-icon">🎥</span>
             </div>
-        </nav>
-
-        <!-- بخش معرفی هیرو چشم‌نواز -->
-        <header class="home-hero">
-            <div class="hero-badge">
-                <span class="badge-dot"></span>
-                اکوسیستم تخخرخرخخرررررررررررخرخخرخخرخرخخرخرخرخخرخرخرخررکتاپ
+            <h3>Download From YouTube</h3>
+            <p class="card-text">دانلودر با رابط کاربری اختصاصی برای استخراج ویدیو و صوت با کیفیت دلخواه از یوتیوب.</p>
+          </div>
+          <div>
+            <div class="card-tags">
+              <span class="tag">Tkinter</span>
+              <span class="tag">yt-dlp</span>
             </div>
-            <h1 class="hero-title">
-                معماری کدهای مدرن در <span class="highlight">PyForge</span>
-            </h1>
-            <p class="hero-desc">
-                مجموعه‌ای مهندسی‌شده از اپلیکیشن‌های دسکتاپ گرافیکی، اسکریپت‌های اتوماسیون سیستمی و ابزارهای امنیتی پایتون؛ طراحی‌شده با تمرکز بر سرعت اجرایی بالا و پایداری.
-            </p>
+            <a href="projects/youtube-downloader.html" class="card-btn">
+              <span>مشاهده و دانلود</span>
+              <span>←</span>
+            </a>
+          </div>
+        </article>
 
-            <div class="hero-stats">
-                <div class="stat-item">
-                    <span class="stat-number">۱۰+</span>
-                    <span class="stat-label">پروژه فعال</span>
-                </div>
-                <div class="stat-divider"></div>
-                <div class="stat-item">
-                    <span class="stat-number">GUI & CLI</span>
-                    <span class="stat-label">تنوع معماری</span>
-                </div>
-                <div class="stat-divider"></div>
-                <div class="stat-item">
-                    <span class="stat-number">۱۰۰٪</span>
-                    <span class="stat-label">مستقل و امن</span>
-                </div>
+        <!-- پروژه ۳: PyVault 2 -->
+        <article class="project-card">
+          <div>
+            <div class="card-top">
+              <span class="category-badge">Security</span>
+              <span class="card-icon">🔐</span>
             </div>
-        </header>
-
-        <!-- بخش شبکه پروژه‌ها -->
-        <main id="projects" class="showcase-section">
-            <div class="section-header">
-                <h2>کاوش در پروژه‌ها</h2>
-                <p>انتخاب اپلیکیشن جهت مشاهده معماری و دریافت سورس / فایل اجرایی</p>
+            <h3>PyVault 2 — مدیریت پسورد</h3>
+            <p class="card-text">سامانه امن ذخیره‌سازی، ویرایش و مدیریت رمزهای عبور بر بستر دیتابیس محلی بدون وابستگی ابری.</p>
+          </div>
+          <div>
+            <div class="card-tags">
+              <span class="tag">Tkinter</span>
+              <span class="tag">SQLite</span>
             </div>
+            <a href="projects/pyvault-2.html" class="card-btn">
+              <span>مشاهده و دانلود</span>
+              <span>←</span>
+            </a>
+          </div>
+        </article>
 
-            <div class="projects-grid">
-                <!-- پروژه ۱: Easy CMD -->
-                <article class="project-card">
-                    <div class="card-top">
-                        <span class="category-badge">CLI Tool</span>
-                        <span class="card-icon">⚡</span>
-                    </div>
-                    <h3>Easy CMD</h3>
-                    <p class="card-text">جعبه‌ابزار خط فرمان چندمنظوره برای اتوماسیون وظایف سیستمی، آنالیز شبکه و ابزارهای سریع توسعه‌دهنده.</p>
-                    <div class="card-tags">
-                        <span class="tag">Python</span>
-                        <span class="tag">CMD</span>
-                        <span class="tag">PyInstaller</span>
-                    </div>
-                    <a href="projects/easy-cmd.html" class="card-btn">
-                        <span>مشاهده و دانلود</span>
-                        <span class="arrow">←</span>
-                    </a>
-                </article>
-
-                <!-- پروژه ۲: YouTube Downloader -->
-                <article class="project-card">
-                    <div class="card-top">
-                        <span class="category-badge">Media / GUI</span>
-                        <span class="card-icon">🎬</span>
-                    </div>
-                    <h3>Download From YouTube</h3>
-                    <p class="card-text">دانلودر با رابط کاربری اختصاصی جهت استخراج ویدیو و صوت از یوتیوب با بالاترین سرعت و کیفیت دلخواه.</p>
-                    <div class="card-tags">
-                        <span class="tag">Tkinter</span>
-                        <span class="tag">yt-dlp</span>
-                        <span class="tag">Media</span>
-                    </div>
-                    <a href="projects/youtube-downloader.html" class="card-btn">
-                        <span>مشاهده و دانلود</span>
-                        <span class="arrow">←</span>
-                    </a>
-                </article>
-
-                <!-- پروژه ۳: PyVault 2 -->
-                <article class="project-card featured">
-                    <div class="card-top">
-                        <span class="category-badge">Security</span>
-                        <span class="card-icon">🔐</span>
-                    </div>
-                    <h3>PyVault 2 — مدیریت پسورد</h3>
-                    <p class="card-text">سامانهٔ ایزوله و مستقل برای ذخیره‌سازی، ویرایش و نگهداری امن رمزهای عبور بدون نیاز به اینترنت.</p>
-                    <div class="card-tags">
-                        <span class="tag">Tkinter</span>
-                        <span class="tag">SQLite</span>
-                        <span class="tag">Standalone</span>
-                    </div>
-                    <a href="projects/pyvault-2.html" class="card-btn">
-                        <span>مشاهده و دانلود</span>
-                        <span class="arrow">←</span>
-                    </a>
-                </article>
-
-                <!-- پروژه ۴: Database Reader -->
-                <article class="project-card">
-                    <div class="card-top">
-                        <span class="category-badge">Database</span>
-                        <span class="card-icon">🗄️</span>
-                    </div>
-                    <h3>Database Reader</h3>
-                    <p class="card-text">نرم‌افزار سریع و سبک برای خواندن، جستجو و نمایش ساختاریافته محتوای جداول پایگاه داده SQLite.</p>
-                    <div class="card-tags">
-                        <span class="tag">Python</span>
-                        <span class="tag">SQLite</span>
-                    </div>
-                    <a href="projects/database-viewer.html" class="card-btn">
-                        <span>مشاهده و دانلود</span>
-                        <span class="arrow">←</span>
-                    </a>
-                </article>
-
-                <!-- پروژه ۵: Supermarket App -->
-                <article class="project-card">
-                    <div class="card-top">
-                        <span class="category-badge">Desktop GUI</span>
-                        <span class="card-icon">🛒</span>
-                    </div>
-                    <h3>Supermarket App</h3>
-                    <p class="card-text">نرم‌افزار جامع مدیریت فروشگاه و سوپرمارکت با امکان ثبت اقلام، محاسبه قیمت و گزارش‌گیری محلی.</p>
-                    <div class="card-tags">
-                        <span class="tag">CustomTkinter</span>
-                    </div>
-                    <a href="projects/supermarket.html" class="card-btn">
-                        <span>مشاهده و دانلود</span>
-                        <span class="arrow">←</span>
-                    </a>
-                </article>
-
-                <!-- پروژه ۶: انتخابگر رنگ RGB -->
-                <article class="project-card">
-                    <div class="card-top">
-                        <span class="category-badge">Web Tool</span>
-                        <span class="card-icon">🎨</span>
-                    </div>
-                    <h3>انتخابگر رنگ RGB</h3>
-                    <p class="card-text">ابزار تحت وب سریع و زیبا برای انتخاب و تبدیل کدهای رنگی HEX به RGB با قابلیت کپی با یک کلیک.</p>
-                    <div class="card-tags">
-                        <span class="tag">HTML/CSS</span>
-                        <span class="tag">JavaScript</span>
-                    </div>
-                    <a href="projects/rgb-color-picker.html" class="card-btn">
-                        <span>مشاهده و دانلود</span>
-                        <span class="arrow">←</span>
-                    </a>
-                </article>
-
-                <!-- پروژه ۷: PyVault 1 -->
-                <article class="project-card">
-                    <div class="card-top">
-                        <span class="category-badge">Security</span>
-                        <span class="card-icon">🛡️</span>
-                    </div>
-                    <h3>PyVault</h3>
-                    <p class="card-text">اولین نسخه از نرم‌افزار گاوصندوق رمز عبور دسکتاپ با رابط مدرن تیره CustomTkinter.</p>
-                    <div class="card-tags">
-                        <span class="tag">CustomTkinter</span>
-                    </div>
-                    <a href="projects/pyvault.html" class="card-btn">
-                        <span>مشاهده و دانلود</span>
-                        <span class="arrow">←</span>
-                    </a>
-                </article>
-
-                <!-- پروژه ۸: User Auth Framework -->
-                <article class="project-card">
-                    <div class="card-top">
-                        <span class="category-badge">Auth</span>
-                        <span class="card-icon">🔑</span>
-                    </div>
-                    <h3>User Auth Framework</h3>
-                    <p class="card-text">چارچوب پایه برای سیستم‌های ثبت‌نام، ورود و احراز هویت دسکتاپ بر بستر پایگاه داده SQLite.</p>
-                    <div class="card-tags">
-                        <span class="tag">Auth</span>
-                    </div>
-                    <a href="projects/user-auth.html" class="card-btn">
-                        <span>مشاهده و دانلود</span>
-                        <span class="arrow">←</span>
-                    </a>
-                </article>
-
-                <!-- پروژه ۹: رسم الگوهای هندسی و گل -->
-                <article class="project-card">
-                    <div class="card-top">
-                        <span class="category-badge">Graphics</span>
-                        <span class="card-icon">🌀</span>
-                    </div>
-                    <h3>رسم الگوهای هندسی و گل</h3>
-                    <p class="card-text">تولید طرح‌ها و موتیف‌های ریاضیاتی چشم‌نواز با استفاده از الگوریتم‌های ماژول گرافیکی Turtle.</p>
-                    <div class="card-tags">
-                        <span class="tag">Turtle</span>
-                    </div>
-                    <a href="projects/turtle-art.html" class="card-btn">
-                        <span>مشاهده و دانلود</span>
-                        <span class="arrow">←</span>
-                    </a>
-                </article>
-
-                <!-- پروژه ۱۰: ماشین حساب پایتون -->
-                <article class="project-card">
-                    <div class="card-top">
-                        <span class="category-badge">Utility</span>
-                        <span class="card-icon">🧮</span>
-                    </div>
-                    <h3>ماشین حساب پایتون</h3>
-                    <p class="card-text">ماشین حساب با رابط کاربری مرتب و اجرای بلادرنگ محاسبات استاندارد و مهندسی.</p>
-                    <div class="card-tags">
-                        <span class="tag">Math</span>
-                    </div>
-                    <a href="projects/calculator.html" class="card-btn">
-                        <span>مشاهده و دانلود</span>
-                        <span class="arrow">←</span>
-                    </a>
-                </article>
+        <!-- پروژه ۴: Database Reader -->
+        <article class="project-card">
+          <div>
+            <div class="card-top">
+              <span class="category-badge">Database</span>
+              <span class="card-icon">🗄️</span>
             </div>
-        </main>
+            <h3>Database Reader</h3>
+            <p class="card-text">نرم‌افزار خواندن، جستجو و نمایش ساختاریافته محتوای جداول پایگاه داده SQLite.</p>
+          </div>
+          <div>
+            <div class="card-tags">
+              <span class="tag">Python</span>
+              <span class="tag">SQLite</span>
+            </div>
+            <a href="projects/database-viewer.html" class="card-btn">
+              <span>مشاهده و دانلود</span>
+              <span>←</span>
+            </a>
+          </div>
+        </article>
 
-        <!-- فوتر مدرن با خط نئونی -->
-        <footer class="main-footer">
-            <p>© ۲۰۲۴ - پلتفرم اختصاصی <strong>PyForge</strong> | توسعه‌یافته با اشتیاق برای پایتون</p>
-        </footer>
-    </div>
+        <!-- پروژه ۵: Supermarket App -->
+        <article class="project-card">
+          <div>
+            <div class="card-top">
+              <span class="category-badge">Desktop GUI</span>
+              <span class="card-icon">🛒</span>
+            </div>
+            <h3>Supermarket App</h3>
+            <p class="card-text">نرم‌افزار فروشگاهی دسکتاپ با قابلیت ثبت فاکتور، مدیریت اقلام و محاسبه مجموع قیمت.</p>
+          </div>
+          <div>
+            <div class="card-tags">
+              <span class="tag">CustomTkinter</span>
+            </div>
+            <a href="projects/supermarket.html" class="card-btn">
+              <span>مشاهده و دانلود</span>
+              <span>←</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- پروژه ۶: انتخابگر رنگ RGB -->
+        <article class="project-card">
+          <div>
+            <div class="card-top">
+              <span class="category-badge">Web Tool</span>
+              <span class="card-icon">🎨</span>
+            </div>
+            <h3>انتخابگر رنگ RGB</h3>
+            <p class="card-text">ابزار تعاملی و سبک برای انتخاب، تبدیل و کپی کدهای رنگی HEX و RGB با یک کلیک.</p>
+          </div>
+          <div>
+            <div class="card-tags">
+              <span class="tag">HTML/CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <a href="projects/rgb-color-picker.html" class="card-btn">
+              <span>مشاهده و دانلود</span>
+              <span>←</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- پروژه ۷: PyVault 1 -->
+        <article class="project-card">
+          <div>
+            <div class="card-top">
+              <span class="category-badge">Security</span>
+              <span class="card-icon">🔒</span>
+            </div>
+            <h3>PyVault</h3>
+            <p class="card-text">نسخه اولیه نرم‌افزار گاوصندوق پسوردها با رابط کاربری تیره CustomTkinter.</p>
+          </div>
+          <div>
+            <div class="card-tags">
+              <span class="tag">CustomTkinter</span>
+            </div>
+            <a href="projects/pyvault.html" class="card-btn">
+              <span>مشاهده و دانلود</span>
+              <span>←</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- پروژه ۸: User Auth Framework -->
+        <article class="project-card">
+          <div>
+            <div class="card-top">
+              <span class="category-badge">Auth</span>
+              <span class="card-icon">👤</span>
+            </div>
+            <h3>User Auth Framework</h3>
+            <p class="card-text">چارچوب استاندارد احراز هویت، ثبت‌نام و اعتبارسنجی ورود کاربر به پایگاه داده.</p>
+          </div>
+          <div>
+            <div class="card-tags">
+              <span class="tag">Auth</span>
+              <span class="tag">SQLite</span>
+            </div>
+            <a href="projects/user-auth.html" class="card-btn">
+              <span>مشاهده و دانلود</span>
+              <span>←</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- پروژه ۹: رسم الگوهای هندسی -->
+        <article class="project-card">
+          <div>
+            <div class="card-top">
+              <span class="category-badge">Graphics</span>
+              <span class="card-icon">📐</span>
+            </div>
+            <h3>رسم الگوهای هندسی و گل</h3>
+            <p class="card-text">ترسیم طرح‌های ریاضی و موتیف‌های متقارن و چشم‌نواز با کتابخانه گرافیکی Turtle.</p>
+          </div>
+          <div>
+            <div class="card-tags">
+              <span class="tag">Turtle</span>
+            </div>
+            <a href="projects/turtle-art.html" class="card-btn">
+              <span>مشاهده و دانلود</span>
+              <span>←</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- پروژه ۱۰: ماشین حساب پایتون -->
+        <article class="project-card">
+          <div>
+            <div class="card-top">
+              <span class="category-badge">Utility</span>
+              <span class="card-icon">🔢</span>
+            </div>
+            <h3>ماشین حساب پایتون</h3>
+            <p class="card-text">ماشین حساب گرافیکی با امکان انجام محاسبات استاندارد و رابط کاربری خلوت.</p>
+          </div>
+          <div>
+            <div class="card-tags">
+              <span class="tag">Python</span>
+              <span class="tag">Math</span>
+            </div>
+            <a href="projects/calculator.html" class="card-btn">
+              <span>مشاهده و دانلود</span>
+              <span>←</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <!-- فوتر مدرن -->
+    <footer class="main-footer">
+      <p>© 2026 PyForge — تمامی حقوق محفوظ است. ابوالفضل نیکبخت.</p>
+    </footer>
+  </div>
 
 </body>
 </html>
